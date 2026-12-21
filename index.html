@@ -1,28 +1,24 @@
 <!DOCTYPE html>
-<html lang="en-ZA" class="scroll-smooth">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Primary SEO Meta Tags -->
-  <title>Continuity Learning (Pty) Ltd | Tutoring, University Support & Tech Training</title>
-  <meta name="description" content="Continuity Learning (Pty) Ltd offers academic tutoring, university-level support, and data science and technology training across South Africa and online. Rates from R250 to R350 per hour." />
-  <meta name="keywords" content="Continuity Learning, Continuity Learning Pty Ltd, academic tutoring South Africa, university tutoring, mathematics tutor, physical sciences, data science training, python, SQL, statistics, online tutoring" />
+  <title>Continuity Learning (Pty) Ltd | Academic Tutoring, University Support &amp; Tech Mentorship</title>
+  <meta name="description" content="Founded by an educator with a BSc background in Mathematics, Computer Science, and Machine Learning. High school tutoring, university quantitative support, and Data Science training in South Africa and online internationally." />
+  <meta name="keywords" content="Continuity Learning, Continuity Learning Pty Ltd, mathematics tutor South Africa, physical sciences tutoring, university calculus statistics tutor, data science mentorship, machine learning training, online tutoring" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph / Social Sharing Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Continuity Learning (Pty) Ltd | Where Learning Continues, Excellence Follows" />
-  <meta property="og:description" content="Academic tutoring, university-level support, and professional technology training. Empowering learners, developing skills, building futures." />
+  <meta property="og:description" content="High school academic tutoring, university quantitative support, and Data Science mentorship led by a BSc Mathematics, Computer Science &amp; ML educator." />
   <meta property="og:image" content="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80" />
   <meta property="og:locale" content="en_ZA" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Continuity Learning (Pty) Ltd | Education & Tech Training" />
-  <meta name="twitter:description" content="Quality academic tutoring, university support, and practical technology training from R250 to R350 per hour." />
+  <meta name="twitter:title" content="Continuity Learning (Pty) Ltd | Education &amp; Quantitative Mentorship" />
+  <meta name="twitter:description" content="Academic tutoring, university support, and technology training from R250 to R350 per hour in South Africa, with international online sessions available." />
 
-  <!-- Structured Data: JSON-LD EducationalOrganization -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,7 +26,7 @@
     "name": "Continuity Learning (Pty) Ltd",
     "telephone": "+27614150961",
     "email": "info@continuitylearning.com",
-    "description": "Quality academic tutoring, university-level support, and professional technology training in South Africa and online.",
+    "description": "Academic tutoring, university quantitative support, and Data Science and Machine Learning mentorship founded by a BSc Mathematics and Computer Science educator.",
     "priceRange": "R250 - R350 per hour",
     "address": {
       "@type": "PostalAddress",
@@ -38,249 +34,112 @@
     },
     "areaServed": [
       "South Africa",
-      "Online"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "category": "Academic Tutoring, University Support, Data Science & Tech Training",
-      "description": "One-on-one, group, online, and face-to-face tutoring from R250 to R350 per hour."
-    }
+      "International Online"
+    ]
   }
   </script>
 
-  <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              blue: '#0F2D5C',
-              blueDark: '#091E40',
-              navy: '#0A2249',
-              footer: '#06152E',
-              green: '#5EC269',
-              greenDark: '#48A653',
-              ice: '#F4F7FA',
-              badge: '#5EC269',
-              dashed: '#8EC999'
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
-          },
-          boxShadow: {
-            card: '0 12px 32px -8px rgba(10, 34, 73, 0.12), 0 4px 12px -4px rgba(10, 34, 73, 0.06)',
-            cardHover: '0 18px 40px -10px rgba(10, 34, 73, 0.18), 0 6px 16px -4px rgba(10, 34, 73, 0.08)',
-            banner: '0 24px 50px -12px rgba(10, 34, 73, 0.28)'
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    /* Base Hero Gradient matching Continuity Learning navy palette */
-    .hero-gradient {
-      background: linear-gradient(135deg, #071936 0%, #0F2D5C 58%, #1A447D 100%);
-    }
-
-    /* Wordmark styling */
-    .brand-wordmark {
-      font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
-      letter-spacing: -0.02em;
-      font-weight: 800;
-      line-height: 1;
-    }
-
-    /* Subtle skip link focus styling */
-    .skip-link {
-      position: absolute;
-      top: -100px;
-      left: 16px;
-      z-index: 100;
-      background: #ffffff;
-      color: #0A2249;
-      font-weight: 700;
-      padding: 12px 20px;
-      border-radius: 9999px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-      transition: top 0.2s ease;
-    }
-    .skip-link:focus {
-      top: 16px;
-      outline: 3px solid #5EC269;
-    }
-
-    /* Desktop dropdown transitions */
-    .nav-dropdown-panel {
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(8px);
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .nav-dropdown:hover .nav-dropdown-panel,
-    .nav-dropdown:focus-within .nav-dropdown-panel {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    /* Modal transitions */
-    .modal-backdrop {
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease;
-    }
-    .modal-backdrop.is-open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    .modal-content {
-      transform: translateY(16px) scale(0.98);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .modal-backdrop.is-open .modal-content {
-      transform: translateY(0) scale(1);
-    }
-
-    /* Image placeholder fallback styling */
-    .img-fallback-bg {
-      background: linear-gradient(135deg, #E8EEF5 0%, #D4E1EF 100%);
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="bg-brand-ice text-slate-900 font-sans antialiased overflow-x-hidden">
+<body>
 
-  <!-- Accessibility Skip Links -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  <a href="#site-footer" class="skip-link" style="left: 220px;">Skip to footer</a>
+  <a href="#site-footer" class="skip-link skip-footer">Skip to footer</a>
 
   <!-- =========================
-       1. HEADER / NAVIGATION
+       HEADER / NAVIGATION
        ========================= -->
-  <header class="sticky top-0 z-50 bg-brand-blue border-b border-white/10 shadow-sm">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 h-20 flex items-center justify-between">
-      <!-- Brand Wordmark -->
-      <a href="#top" class="inline-flex items-center gap-2.5 text-white focus:outline-none focus:ring-2 focus:ring-brand-green rounded-md px-1" aria-label="Continuity Learning Home">
-        <svg class="w-10 h-7 flex-shrink-0" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+        <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
           <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
           <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
           <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
         </svg>
-        <span class="flex flex-col leading-none">
-          <span class="brand-wordmark text-[1.15rem] sm:text-[1.25rem] tracking-tight text-white">CONTINUITY</span>
-          <span class="mt-0.5 bg-brand-green text-brand-navy text-[0.58rem] font-extrabold tracking-[0.34em] px-1.5 py-[2px] rounded-[2px] text-center">LEARNING</span>
+        <span class="brand-logo-text">
+          <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+          <span class="brand-logo-sub">LEARNING</span>
         </span>
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-white font-semibold text-[0.95rem]">
-        <!-- Company Dropdown -->
-        <div class="relative nav-dropdown">
-          <button type="button" class="flex items-center gap-1.5 py-2 hover:text-brand-green transition-colors focus:outline-none focus:text-brand-green" aria-expanded="false" aria-haspopup="true">
-            Company
-            <svg class="w-4 h-4 opacity-90" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-            </svg>
-          </button>
-          <div class="nav-dropdown-panel absolute left-0 top-full pt-2 w-56">
-            <div class="bg-white rounded-2xl shadow-card border border-slate-100 py-2 text-slate-800">
-              <a href="#top" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Home</a>
-              <a href="#about" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">About</a>
-              <a href="#enrol" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Rates</a>
-              <a href="#articles" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Articles</a>
-              <button type="button" data-open-modal="Contact Continuity Learning" class="w-full text-left block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Contact</button>
-              <a href="#about" class="block px-5 py-2.5 text-sm font-semibold text-brand-blue border-t border-slate-100 mt-1 pt-2.5 hover:bg-brand-ice transition-colors">Flexible Options</a>
-            </div>
-          </div>
-        </div>
+      <nav aria-label="Primary Navigation" class="desktop-nav">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
 
-        <!-- Programmes Dropdown -->
-        <div class="relative nav-dropdown">
-          <button type="button" class="flex items-center gap-1.5 py-2 hover:text-brand-green transition-colors focus:outline-none focus:text-brand-green" aria-expanded="false" aria-haspopup="true">
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
             Programmes
-            <svg class="w-4 h-4 opacity-90" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          <div class="nav-dropdown-panel absolute left-0 top-full pt-2 w-60">
-            <div class="bg-white rounded-2xl shadow-card border border-slate-100 py-2 text-slate-800">
-              <a href="#about" class="block px-5 py-2.5 text-sm font-bold text-brand-blue bg-brand-ice/70">Academic Tutoring</a>
-              <a href="#about" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">University Support</a>
-              <a href="#about" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Data Science & Tech</a>
-              <a href="#about" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Statistics & Analytics</a>
-              <a href="#enrol" class="block px-5 py-2.5 text-sm font-medium hover:bg-brand-ice hover:text-brand-blue transition-colors">Online & Face-to-Face</a>
+          <div class="nav-dropdown-panel">
+            <div class="nav-dropdown-card">
+              <a href="programmes.html" class="nav-dropdown-item is-highlight">All Programmes &amp; Curriculum</a>
+              <a href="programmes.html?filter=high-school#tracks" class="nav-dropdown-item">High School Academy</a>
+              <a href="programmes.html?filter=university#tracks" class="nav-dropdown-item">University Quantitative Support</a>
+              <a href="programmes.html?filter=tech#tracks" class="nav-dropdown-item">Data Science &amp; Tech Mentorship</a>
+              <a href="programmes.html#rates" class="nav-dropdown-item has-divider">Tuition Rates (R250–R350/hr)</a>
             </div>
           </div>
         </div>
 
-        <a href="#about" class="py-2 hover:text-brand-green transition-colors">University</a>
-        <a href="#courses" class="py-2 hover:text-brand-green transition-colors">Tech Training</a>
-        <a href="#enrol" class="py-2 hover:text-brand-green transition-colors">Rates</a>
+        <a href="enrol.html#founder" class="nav-link">Founder &amp; Approach</a>
+        <a href="programmes.html#rates" class="nav-link">Rates</a>
+        <a href="enrol.html#contact-direct" class="nav-link">Contact</a>
       </nav>
 
-      <!-- Desktop Right CTA -->
-      <div class="hidden lg:flex items-center">
-        <button type="button" data-open-modal="Enrol with Continuity Learning" class="inline-flex items-center gap-2 border-2 border-white text-white font-bold text-sm px-6 py-2.5 rounded-full hover:bg-brand-green hover:border-brand-green hover:text-brand-navy transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-green focus:ring-offset-2 focus:ring-offset-brand-blue">
+      <div class="header-cta">
+        <a href="enrol.html#enrol-form" class="btn btn-sm btn-outline-white">
           Enrol
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+          <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
           </svg>
-        </button>
+        </a>
       </div>
 
-      <!-- Mobile Hamburger Toggle -->
-      <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-brand-green transition-colors" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg id="hamburger-icon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+      <button id="mobile-menu-btn" type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg id="hamburger-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
-        <svg id="close-icon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <svg id="close-icon" class="hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
         </svg>
       </button>
     </div>
 
-    <!-- Mobile Slide-Down Drawer -->
-    <div id="mobile-drawer" class="lg:hidden hidden bg-brand-navy border-t border-white/10 px-6 py-6 text-white shadow-xl">
-      <nav aria-label="Mobile Navigation" class="flex flex-col space-y-4 font-semibold text-base">
-        <div class="border-b border-white/10 pb-3">
-          <p class="text-xs uppercase tracking-widest text-brand-green mb-2">Company</p>
-          <div class="grid grid-cols-2 gap-y-2 text-sm font-medium text-white/90">
-            <a href="#top" class="mobile-link hover:text-brand-green">Home</a>
-            <a href="#about" class="mobile-link hover:text-brand-green">About</a>
-            <a href="#enrol" class="mobile-link hover:text-brand-green">Rates</a>
-            <a href="#articles" class="mobile-link hover:text-brand-green">Articles</a>
-            <button type="button" data-open-modal="Contact Continuity Learning" class="mobile-link text-left hover:text-brand-green">Contact</button>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="Mobile Navigation" class="mobile-nav">
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Pages</p>
+          <div class="mobile-nav-grid">
+            <a href="index.html" class="mobile-link is-active">Home</a>
+            <a href="programmes.html" class="mobile-link">Programmes</a>
+            <a href="enrol.html#founder" class="mobile-link">Founder &amp; Approach</a>
+            <a href="programmes.html#rates" class="mobile-link">Tuition Rates</a>
+            <a href="enrol.html#contact-direct" class="mobile-link">Contact Details</a>
           </div>
         </div>
-        <div class="border-b border-white/10 pb-3">
-          <p class="text-xs uppercase tracking-widest text-brand-green mb-2">Programmes</p>
-          <div class="grid grid-cols-2 gap-y-2 text-sm font-medium text-white/90">
-            <a href="#about" class="mobile-link font-bold text-white">Academic Tutoring</a>
-            <a href="#about" class="mobile-link hover:text-brand-green">University Support</a>
-            <a href="#about" class="mobile-link hover:text-brand-green">Data Science & Tech</a>
-            <a href="#about" class="mobile-link hover:text-brand-green">Statistics</a>
-            <a href="#enrol" class="mobile-link hover:text-brand-green">Flexible Options</a>
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Learning Tracks</p>
+          <div class="mobile-nav-grid">
+            <a href="programmes.html?filter=high-school#tracks" class="mobile-link">High School Academy</a>
+            <a href="programmes.html?filter=university#tracks" class="mobile-link">University Support</a>
+            <a href="programmes.html?filter=tech#tracks" class="mobile-link">Data Science &amp; ML</a>
+            <a href="programmes.html#formats" class="mobile-link">Online &amp; In-Person</a>
           </div>
         </div>
-        <a href="#about" class="mobile-link py-1 hover:text-brand-green">University</a>
-        <a href="#courses" class="mobile-link py-1 hover:text-brand-green">Tech Training</a>
-        <a href="#enrol" class="mobile-link py-1 hover:text-brand-green">Rates</a>
-        <div class="pt-3">
-          <button type="button" data-open-modal="Enrol with Continuity Learning" class="mobile-link w-full inline-flex items-center justify-center gap-2 bg-brand-green text-brand-navy font-bold text-base px-6 py-3.5 rounded-full hover:bg-white transition-colors">
-            Enrol
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+        <div>
+          <a href="enrol.html#enrol-form" class="mobile-link btn btn-md btn-green btn-full">
+            Enrol Now
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
             </svg>
-          </button>
+          </a>
         </div>
       </nav>
     </div>
@@ -291,305 +150,295 @@
        ========================= -->
   <main id="main-content">
 
-    <!-- 2. HERO SECTION -->
-    <section id="top" class="relative hero-gradient text-white pt-14 pb-28 sm:pt-20 sm:pb-36 lg:pt-24 lg:pb-44 overflow-hidden">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-          <!-- Left Text Column -->
-          <div class="lg:col-span-7 text-left">
-            <p class="uppercase tracking-[0.18em] text-xs sm:text-sm font-bold text-brand-green mb-4 sm:mb-6">
-              Continuity Learning (Pty) Ltd
-            </p>
-            <h1 class="mb-6 sm:mb-8 leading-[1.02]">
-              <span class="block sm:inline brand-wordmark text-[3.5rem] sm:text-[4.5rem] lg:text-[5rem] font-extrabold mr-0 sm:mr-3">Continuity</span>
-              <span class="block sm:inline font-sans font-extrabold text-[3rem] sm:text-[4rem] lg:text-[4.5rem] tracking-tight text-brand-green">Learning</span>
+    <!-- 1. HERO SECTION -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Continuity Learning (Pty) Ltd</p>
+            <h1 class="hero-title">
+              Continuity <span class="hero-accent">Learning</span>
             </h1>
-            <p class="text-lg sm:text-xl lg:text-[1.35rem] leading-relaxed text-white/95 max-w-xl font-normal">
-              Where learning continues, excellence follows. <strong class="font-bold text-white">Academic tutoring, university support, and technology training</strong> from R250 to R350 per hour.
+            <p class="hero-lead">
+              Where learning continues, excellence follows. Founded by a classroom educator with a <strong>BSc background in Mathematics, Computer Science, and Machine Learning</strong> — guiding high school learners, university students, and technical professionals across South Africa and online internationally.
             </p>
+            <div class="hero-actions">
+              <a href="programmes.html" class="btn btn-md btn-green">
+                Explore programmes
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="enrol.html#enrol-form" class="btn btn-md btn-outline-white">
+                Enrol now
+              </a>
+            </div>
           </div>
 
-          <!-- Right Circular Visual (Desktop sits inline overlapping the curve, Mobile centered below) -->
-          <div class="lg:col-span-5 flex justify-center lg:justify-end">
-            <div class="hidden lg:block relative w-[340px] h-[340px] xl:w-[390px] xl:h-[390px]">
-              <div class="w-full h-full rounded-full overflow-hidden border-[8px] border-white shadow-2xl img-fallback-bg">
-                <img
-                  src="https://plus.unsplash.com/premium_photo-1724800663787-094f67f76f82?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-                  alt="Students studying science together during a practical lesson"
-                  class="w-full h-full object-cover object-center"
-                  onerror="this.src='https://placehold.co/600x600/E8EEF5/0F2D5C?text=Continuity+Learning';"
-                />
-              </div>
+          <div class="hero-visual">
+            <div class="hero-circle-desktop img-fallback-bg">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1724800663787-094f67f76f82?w=600&auto=format&fit=crop&q=75&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                alt="High school students working through a practical science lesson"
+              />
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Smooth Swooping Curved Bottom SVG Edge -->
-      <div class="absolute bottom-0 left-0 right-0 w-full leading-none pointer-events-none z-0">
-        <svg viewBox="0 0 1440 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-[70px] sm:h-[110px] lg:h-[150px]" preserveAspectRatio="none">
+      <div class="hero-curve">
+        <svg viewBox="0 0 1440 160" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0 110C380 180 960 155 1440 20V160H0V110Z" fill="#F4F7FA" />
         </svg>
       </div>
     </section>
 
-    <!-- Mobile Overlapping Circular Image (Shown cleanly on mobile/tablet) -->
-    <div class="lg:hidden relative z-20 -mt-28 sm:-mt-36 mb-8 flex justify-center px-5">
-      <div class="w-[270px] h-[270px] sm:w-[320px] sm:h-[320px] rounded-full overflow-hidden border-[6px] border-white shadow-2xl img-fallback-bg">
+    <div class="hero-circle-mobile">
+      <div class="hero-circle-mobile-frame img-fallback-bg">
         <img
-          src="https://plus.unsplash.com/premium_photo-1724800663787-094f67f76f82?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-          alt="Students studying science together during a practical lesson"
-          class="w-full h-full object-cover object-center"
-          onerror="this.src='https://placehold.co/600x600/E8EEF5/0F2D5C?text=Continuity+Learning';"
+          src="https://plus.unsplash.com/premium_photo-1724800663787-094f67f76f82?w=600&auto=format&fit=crop&q=75&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          alt="High school students working through a practical science lesson"
         />
       </div>
     </div>
 
-    <!-- 3. VALUE PROPOSITION / FEATURE SECTION -->
-    <section id="about" class="py-10 sm:py-16 lg:py-20 px-5 sm:px-8 lg:px-10 max-w-6xl mx-auto">
-      <div class="max-w-3xl mb-10 sm:mb-12">
-        <h2 class="text-[1.75rem] sm:text-[2.25rem] lg:text-[2.5rem] font-extrabold text-brand-navy leading-[1.22] tracking-tight">
-          Empowering learners, developing skills, and building futures
-        </h2>
-      </div>
+    <!-- 2. VALUE PROPOSITION / CREDIBILITY PILLARS -->
+    <section id="about" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-navy">Academic Mentorship</p>
+          <h2 class="section-title">
+            Classroom teaching clarity backed by BSc quantitative depth
+          </h2>
+          <p class="section-subtitle">
+            Many school tutors stop at memorised exam rules, while industry specialists often struggle to teach beginners clearly. Continuity Learning combines experienced classroom teaching with formal training in Mathematics, Computer Science, Data Science, and Machine Learning.
+          </p>
+        </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-        <!-- Feature Card 1 -->
-        <article class="bg-white rounded-2xl p-7 sm:p-8 shadow-card hover:shadow-cardHover transition-shadow duration-300 flex items-start gap-5 border border-slate-100/80">
-          <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-brand-green/20 flex items-center justify-center">
-            <div class="w-7 h-7 rounded-md bg-brand-green flex items-center justify-center shadow-sm">
-              <svg class="w-4 h-4 text-brand-navy" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-              </svg>
+        <div class="grid-2">
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
             </div>
-          </div>
-          <div>
-            <h3 class="text-lg sm:text-xl font-bold text-brand-navy mb-2">Academic Tutoring & University Support</h3>
-            <p class="text-slate-600 text-[0.975rem] leading-relaxed">
-              Mathematics and Mathematical Literacy, Physical Sciences, Life Sciences, English, Languages, Statistics, Applied Mathematics, Calculus, Algebra, and Research Methods.
-            </p>
-          </div>
-        </article>
+            <div>
+              <h3 class="feature-title">First-Principles Teaching</h3>
+              <p class="feature-text">
+                Every lesson identifies where understanding broke down, rebuilds the core mathematical or scientific concept clearly, and reinforces fluency through structured practice.
+              </p>
+            </div>
+          </article>
 
-        <!-- Feature Card 2 -->
-        <article class="bg-white rounded-2xl p-7 sm:p-8 shadow-card hover:shadow-cardHover transition-shadow duration-300 flex items-start gap-5 border border-slate-100/80">
-          <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-brand-green/20 flex items-center justify-center">
-            <div class="w-7 h-7 rounded-md bg-brand-green flex items-center justify-center shadow-sm">
-              <svg class="w-4 h-4 text-brand-navy" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-              </svg>
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
             </div>
-          </div>
-          <div>
-            <h3 class="text-lg sm:text-xl font-bold text-brand-navy mb-2">Tech Training & Flexible Learning</h3>
-            <p class="text-slate-600 text-[0.975rem] leading-relaxed">
-              Data Science, Machine Learning, Artificial Intelligence, Python, SQL, Data Analytics, and Excel — available online, face-to-face, one-on-one, or in groups.
-            </p>
-          </div>
-        </article>
+            <div>
+              <h3 class="feature-title">Continuity Across Academic Stages</h3>
+              <p class="feature-text">
+                Learners progress within one consistent academic standard — from Grade 8–12 Mathematics and Sciences to university Calculus, Statistics, Python, SQL, and Machine Learning.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 4. "ENROL TODAY" CTA BANNER CARD -->
-    <section id="enrol" class="py-10 sm:py-16 px-5 sm:px-8 lg:px-10 max-w-6xl mx-auto">
-      <div class="rounded-3xl overflow-hidden shadow-banner grid grid-cols-1 lg:grid-cols-12 bg-brand-blue">
-        <!-- Photo Side -->
-        <div class="lg:col-span-6 h-64 sm:h-80 lg:h-auto relative img-fallback-bg overflow-hidden">
-          <img
-            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=85"
-            alt="Students working and studying together"
-            class="w-full h-full object-cover object-center"
-            onerror="this.src='https://placehold.co/800x600/DCE7F5/0F2D5C?text=Continuity+Learning+Students';"
-          />
+    <!-- 3. SPLIT ENROLMENT CTA BANNER -->
+    <section id="enrol-cta" class="section">
+      <div class="container-narrow">
+        <div class="cta-banner">
+          <div class="cta-banner-media img-fallback-bg">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=85"
+              alt="Students collaborating during an academic study session"
+            />
+          </div>
+
+          <div class="cta-banner-body">
+            <h2 class="cta-banner-title">
+              Enrol <span class="hero-accent">today</span>
+            </h2>
+            <p class="cta-banner-text">
+              South African tuition runs from R250 to R350 per hour depending on subject, academic level, and session format. Online mentorship is also open to international students on enquiry.
+            </p>
+            <div>
+              <a href="enrol.html#enrol-form" class="btn btn-lg btn-green">
+                Start your enrolment enquiry
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ACADEMY PATHWAYS OVERVIEW -->
+    <section id="pathways" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow">Academy Pathways</p>
+          <h2 class="section-title">Structured support from high school classrooms to technical careers</h2>
         </div>
 
-        <!-- Navy CTA Panel -->
-        <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-center text-white bg-gradient-to-br from-brand-blue to-brand-blueDark">
-          <h2 class="text-[2.25rem] sm:text-[2.75rem] font-extrabold leading-tight mb-4 tracking-tight">
-            Enrol <span class="text-brand-green">today</span>
-          </h2>
-          <p class="text-white/95 text-base sm:text-lg leading-relaxed mb-8 max-w-md">
-            Rates are R250 to R350 per hour depending on subject, level, and training needs. Call or WhatsApp 061 415 0961, or email info@continuitylearning.com.
-          </p>
-          <div>
-            <button type="button" data-open-modal="Start learning with Continuity Learning" class="inline-flex items-center gap-2 border-2 border-brand-green bg-brand-green text-brand-navy font-bold text-sm sm:text-base px-7 py-3.5 rounded-full hover:bg-white hover:border-white transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-green focus:ring-offset-2 focus:ring-offset-brand-blue">
-              Keep the journey going
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+        <div class="articles-grid">
+          <article class="article-card">
+            <a href="programmes.html?filter=high-school#tracks" class="article-thumb img-fallback-bg">
+              <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
+                alt="Student solving mathematics and science problems in a workbook"
+              />
+            </a>
+            <p class="article-meta">High School &amp; University Support</p>
+            <h3 class="article-title">
+              <a href="programmes.html?filter=high-school#tracks">
+                Mathematics, Physical Sciences, Calculus, Linear Algebra, and Statistics
+              </a>
+            </h3>
+            <p class="article-desc">
+              Individual and small-group tuition for high school learners (Mathematics, Mathematical Literacy, Physical Sciences, Life Sciences, English) and university undergraduates tackling demanding quantitative coursework.
+            </p>
+            <a href="programmes.html#tracks" class="article-link">
+              View academic curriculum
+              <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
               </svg>
-            </button>
-          </div>
+            </a>
+          </article>
+
+          <article class="article-card">
+            <a href="programmes.html?filter=tech#tracks" class="article-thumb img-fallback-bg">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
+                alt="Structured desk workspace for programming and data analytics study"
+              />
+            </a>
+            <p class="article-meta">Data Science &amp; Tech Mentorship</p>
+            <h3 class="article-title">
+              <a href="programmes.html?filter=tech#tracks">
+                Python, SQL, Machine Learning, Data Analytics, and Advanced Excel
+              </a>
+            </h3>
+            <p class="article-desc">
+              Practical, mentor-led technical training designed for university students, graduates, and working professionals building real competence in programming, data analysis, and applied machine learning.
+            </p>
+            <a href="programmes.html?filter=tech#tracks" class="article-link">
+              View technical mentorship
+              <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <hr class="dashed-divider" />
+
+        <div class="action-row">
+          <a href="enrol.html#founder" class="btn btn-md btn-outline-navy">
+            Read founder background
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+
+          <a href="programmes.html" class="btn btn-md btn-navy">
+            See all programmes &amp; rates
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
         </div>
       </div>
     </section>
-
-    <!-- 5. RESOURCES / LATEST ARTICLES SECTION -->
-    <section id="articles" class="py-16 sm:py-20 px-5 sm:px-8 lg:px-10 max-w-6xl mx-auto">
-      <div class="mb-10">
-        <p class="uppercase tracking-[0.16em] text-xs font-bold text-slate-600 mb-2">Resources</p>
-        <h2 class="text-[1.85rem] sm:text-[2.25rem] font-extrabold text-brand-navy tracking-tight">Latest articles</h2>
-      </div>
-
-      <!-- 2-Column Responsive Articles Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12">
-        <!-- Article 1 -->
-        <article class="group flex flex-col">
-          <div class="rounded-2xl overflow-hidden mb-5 aspect-[16/10] img-fallback-bg shadow-sm">
-            <img
-              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80"
-              alt="Student writing notes in a workbook with a pen and study materials"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              onerror="this.src='https://placehold.co/800x500/E8EEF5/0F2D5C?text=Study+Notes';"
-            />
-          </div>
-          <time datetime="2026-05-04" class="text-sm font-medium text-slate-500 mb-2.5">May 4, 2026</time>
-          <h3 class="text-xl sm:text-[1.35rem] font-extrabold text-brand-navy leading-snug mb-4 group-hover:text-brand-greenDark transition-colors">
-            Building Strong Foundations in Mathematics, Physical Sciences, and Statistics
-          </h3>
-          <a href="#articles" class="inline-flex items-center gap-1.5 text-brand-blue font-bold text-sm sm:text-[0.95rem] hover:underline mt-auto w-fit">
-            Read article
-            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </a>
-        </article>
-
-        <!-- Article 2 -->
-        <article class="group flex flex-col">
-          <div class="rounded-2xl overflow-hidden mb-5 aspect-[16/10] bg-slate-100 border border-slate-200/80 shadow-sm flex items-center justify-center">
-            <img
-              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
-              alt="Clean study desk setup for focused tutoring and coursework"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              onerror="this.src='https://placehold.co/800x500/F1F5F9/475569?text=Study+Setup';"
-            />
-          </div>
-          <time datetime="2026-03-19" class="text-sm font-medium text-slate-500 mb-2.5">March 19, 2026</time>
-          <h3 class="text-xl sm:text-[1.35rem] font-extrabold text-brand-navy leading-snug mb-4 group-hover:text-brand-greenDark transition-colors">
-            Choosing Between One-on-One, Group, and Online Tutoring
-          </h3>
-          <a href="#articles" class="inline-flex items-center gap-1.5 text-brand-blue font-bold text-sm sm:text-[0.95rem] hover:underline mt-auto w-fit">
-            Read article
-            <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </a>
-        </article>
-      </div>
-
-      <!-- Dashed Divider -->
-      <hr class="my-10 sm:my-12 border-0 border-t-2 border-dashed border-brand-dashed" />
-
-      <!-- Bottom Side-by-Side Pill Buttons -->
-      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4">
-        <button type="button" data-open-modal="Contact Continuity Learning" class="inline-flex items-center gap-2 border-2 border-brand-blue text-brand-blue font-bold text-sm sm:text-base px-7 py-3 rounded-full hover:bg-brand-blue hover:text-white transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2">
-          Contact us
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
-
-        <a href="#articles" class="inline-flex items-center gap-2 bg-brand-blue border-2 border-brand-blue text-white font-bold text-sm sm:text-base px-7 py-3 rounded-full hover:bg-brand-blueDark hover:border-brand-blueDark transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2">
-          See all articles
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-          </svg>
-        </a>
-      </div>
-    </section>
-
-    <!-- Anchor for Tech Training Links -->
-    <div id="courses" class="sr-only">Programmes: Data Science, Machine Learning, Artificial Intelligence, Python Programming, SQL & Database Management, Data Analytics and Visualisation, Microsoft Excel & Advanced Analytics, Statistics</div>
   </main>
 
   <!-- =========================
-       7. FOOTER
+       FOOTER
        ========================= -->
-  <footer id="site-footer" class="bg-brand-footer text-white pt-14 pb-16 px-5 sm:px-8 lg:px-10">
-    <div class="max-w-7xl mx-auto">
-      <!-- Top Brand & Legal Row -->
-      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8 pb-12 border-b border-white/10">
-        <div>
-          <a href="#top" class="inline-flex items-center gap-2.5 text-white mb-4 focus:outline-none focus:ring-2 focus:ring-brand-green rounded" aria-label="Continuity Learning Home">
-            <svg class="w-10 h-7 flex-shrink-0" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+            <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
               <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
               <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
               <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
             </svg>
-            <span class="flex flex-col leading-none">
-              <span class="brand-wordmark text-[1.2rem] tracking-tight text-white">CONTINUITY</span>
-              <span class="mt-0.5 bg-brand-green text-brand-navy text-[0.58rem] font-extrabold tracking-[0.34em] px-1.5 py-[2px] rounded-[2px] text-center">LEARNING</span>
+            <span class="brand-logo-text">
+              <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+              <span class="brand-logo-sub">LEARNING</span>
             </span>
           </a>
-          <p class="text-white/80 text-sm mb-3">
-            Copyright © Continuity Learning (Pty) Ltd 2026. All Rights Reserved.
+          <p class="footer-copy">
+            Copyright &copy; Continuity Learning (Pty) Ltd 2026. All Rights Reserved.
           </p>
-          <div class="flex items-center gap-4 text-xs sm:text-sm text-white/75">
-            <a href="#site-footer" class="hover:text-white underline-offset-4 hover:underline">Privacy Policy</a>
-            <a href="#site-footer" class="hover:text-white underline-offset-4 hover:underline">T’s and C’s</a>
+          <div class="footer-legal">
+            <span>South Africa &amp; Online Internationally</span>
           </div>
 
-          <!-- Solid Green Enrol Button -->
-          <div class="mt-7">
-            <button type="button" data-open-modal="Enrol with Continuity Learning" class="inline-flex items-center gap-2 bg-brand-green text-brand-navy font-bold text-sm sm:text-base px-8 py-3 rounded-full hover:bg-white transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-brand-green">
+          <div class="footer-cta-wrap">
+            <a href="enrol.html#enrol-form" class="btn btn-md btn-green">
               Enrol
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
               </svg>
-            </button>
+            </a>
           </div>
         </div>
 
-        <!-- 4-Column Links Grid -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 lg:gap-12 text-sm">
-          <!-- Column 1: Company -->
+        <div class="footer-links-grid">
           <div>
-            <h3 class="font-bold text-white text-base mb-4">Company</h3>
-            <ul class="space-y-2.5 text-white/80">
-              <li><a href="#top" class="hover:text-brand-green transition-colors">Home</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">About</a></li>
-              <li><a href="#enrol" class="hover:text-brand-green transition-colors">Rates</a></li>
-              <li><a href="#articles" class="hover:text-brand-green transition-colors">Articles</a></li>
-              <li><button type="button" data-open-modal="Contact Continuity Learning" class="hover:text-brand-green transition-colors text-left">Contact</button></li>
+            <h3 class="footer-col-title">Academy</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="programmes.html">Programmes</a></li>
+              <li><a href="programmes.html#rates">Tuition Rates</a></li>
+              <li><a href="enrol.html#founder">Founder &amp; Approach</a></li>
+              <li><a href="enrol.html#enrol-form">Enrol</a></li>
             </ul>
           </div>
 
-          <!-- Column 2: Academic Tutoring -->
           <div>
-            <h3 class="font-bold text-white text-base mb-4">Tutoring</h3>
-            <ul class="space-y-2.5 text-white/80">
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Mathematics & Literacy</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Physical Sciences</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Life Sciences</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">English & Languages</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Statistics</a></li>
-              <li><a href="#enrol" class="hover:text-brand-green transition-colors">Other Subjects</a></li>
+            <h3 class="footer-col-title">High School</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=high-school#tracks">Mathematics &amp; Literacy</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Physical Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Life Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">English &amp; Languages</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Statistics</a></li>
             </ul>
           </div>
 
-          <!-- Column 3: University & Tech -->
           <div>
-            <h3 class="font-bold text-white text-base mb-4">University & Tech</h3>
-            <ul class="space-y-2.5 text-white/80">
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Applied Mathematics</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Calculus & Algebra</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Research Methods</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Data Science & AI</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Python & SQL</a></li>
-              <li><a href="#about" class="hover:text-brand-green transition-colors">Excel Analytics</a></li>
+            <h3 class="footer-col-title">University &amp; Tech</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=university#tracks">Calculus &amp; Algebra</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Applied Mathematics</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Research Methods</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Data Science &amp; ML</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Python, SQL &amp; Excel</a></li>
             </ul>
           </div>
 
-          <!-- Column 4: Learning & Contact -->
           <div>
-            <h3 class="font-bold text-white text-base mb-4">Contact</h3>
-            <ul class="space-y-2.5 text-white/80">
-              <li><a href="#enrol" class="hover:text-brand-green transition-colors">Online Tutoring</a></li>
-              <li><a href="#enrol" class="hover:text-brand-green transition-colors">Face-to-Face Tutoring</a></li>
-              <li><a href="#enrol" class="hover:text-brand-green transition-colors">One-on-One & Groups</a></li>
-              <li><a href="tel:0614150961" class="text-white font-semibold hover:text-brand-green transition-colors">061 415 0961</a></li>
-              <li><a href="mailto:info@continuitylearning.com" class="hover:text-brand-green transition-colors break-all">info@continuitylearning.com</a></li>
+            <h3 class="footer-col-title">Contact</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html#formats">Online (SA &amp; Global)</a></li>
+              <li><a href="programmes.html#formats">Face-to-Face (SA)</a></li>
+              <li><a href="tel:+27614150961" class="is-strong">061 415 0961</a></li>
+              <li><a href="https://wa.me/27614150961" target="_blank" rel="noopener">WhatsApp (+27 61 415 0961)</a></li>
+              <li><a href="mailto:info@continuitylearning.com" class="break-all">info@continuitylearning.com</a></li>
             </ul>
           </div>
         </div>
@@ -597,204 +446,6 @@
     </div>
   </footer>
 
-  <!-- =========================
-       6. STATIC ENROLMENT / CONTACT MODAL
-       ========================= -->
-  <div id="inquiry-modal" class="modal-backdrop fixed inset-0 z-[100] bg-brand-navy/75 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
-    <div class="modal-content bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
-      <!-- Modal Header -->
-      <div class="bg-brand-blue text-white px-6 sm:px-8 py-5 flex items-center justify-between flex-shrink-0">
-        <div>
-          <p class="text-[11px] uppercase tracking-[0.16em] text-brand-green font-bold mb-0.5">Continuity Learning (Pty) Ltd</p>
-          <h2 id="modal-title" class="text-xl sm:text-2xl font-extrabold">Enrol with Continuity Learning</h2>
-        </div>
-        <button id="modal-close-btn" type="button" class="p-2 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-brand-green" aria-label="Close modal">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <!-- Modal Body -->
-      <div class="p-6 sm:p-8 overflow-y-auto">
-        <!-- Inquiry Form -->
-        <form id="inquiry-form" class="space-y-4">
-          <div>
-            <label for="full-name" class="block text-sm font-semibold text-slate-700 mb-1.5">Full Name *</label>
-            <input id="full-name" name="fullName" type="text" required placeholder="e.g. Thabo Mokoena" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition" />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label for="email" class="block text-sm font-semibold text-slate-700 mb-1.5">Email Address *</label>
-              <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition" />
-            </div>
-            <div>
-              <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1.5">Phone Number *</label>
-              <input id="phone" name="phone" type="tel" required placeholder="061 415 0961" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition" />
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label for="subject" class="block text-sm font-semibold text-slate-700 mb-1.5">Programme of Interest</label>
-              <select id="subject" name="subject" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm bg-white focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition">
-                <option value="Academic Tutoring" selected>Academic Tutoring</option>
-                <option value="University Support">University Support</option>
-                <option value="Data Science & Tech Training">Data Science & Tech Training</option>
-                <option value="Mathematics & Statistics">Mathematics & Statistics</option>
-                <option value="Python, SQL & Excel Analytics">Python, SQL & Excel Analytics</option>
-                <option value="Research & Quantitative Methods">Research & Quantitative Methods</option>
-              </select>
-            </div>
-            <div>
-              <label for="campus" class="block text-sm font-semibold text-slate-700 mb-1.5">Learning Option</label>
-              <select id="campus" name="campus" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm bg-white focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition">
-                <option value="Online Tutoring" selected>Online Tutoring</option>
-                <option value="Face-to-Face Tutoring">Face-to-Face Tutoring</option>
-                <option value="One-on-One Sessions">One-on-One Sessions</option>
-                <option value="Group Tutoring">Group Tutoring</option>
-                <option value="Personalised Training Programme">Personalised Training</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label for="message" class="block text-sm font-semibold text-slate-700 mb-1.5">Message / Level & Subject</label>
-            <textarea id="message" name="message" rows="3" placeholder="Tell us your subject, level, or training requirements..." class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-slate-900 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none transition resize-none"></textarea>
-          </div>
-
-          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-brand-blue text-white font-bold text-base py-3.5 rounded-full hover:bg-brand-blueDark transition-colors shadow-md focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2">
-            Submit Inquiry
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </button>
-          <p class="text-[11px] text-center text-slate-500">
-            Client-side preview only. For direct enquiries, call or WhatsApp 061 415 0961 or email info@continuitylearning.com.
-          </p>
-        </form>
-
-        <!-- Client-side Confirmation State -->
-        <div id="inquiry-success" class="hidden text-center py-6 space-y-4">
-          <div class="w-16 h-16 mx-auto rounded-full bg-brand-green/20 text-brand-greenDark flex items-center justify-center">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-            </svg>
-          </div>
-          <h3 class="text-2xl font-extrabold text-brand-navy">Inquiry received</h3>
-          <p id="confirmation-summary" class="text-slate-600 text-sm sm:text-base max-w-sm mx-auto leading-relaxed">
-            Our team will contact you shortly. You can also reach us on 061 415 0961 or info@continuitylearning.com.
-          </p>
-          <div class="pt-3">
-            <button id="success-done-btn" type="button" class="inline-flex items-center justify-center bg-brand-blue text-white font-bold text-sm px-8 py-3 rounded-full hover:bg-brand-blueDark transition-colors">
-              Back to Continuity Learning
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- =========================
-       MINIMAL VANILLA JAVASCRIPT
-       ========================= -->
-  <script>
-    (function () {
-      // 1. Mobile Hamburger Menu Toggle
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const mobileDrawer = document.getElementById('mobile-drawer');
-      const hamburgerIcon = document.getElementById('hamburger-icon');
-      const closeIcon = document.getElementById('close-icon');
-      const mobileLinks = document.querySelectorAll('.mobile-link');
-
-      function setMobileMenuOpen(isOpen) {
-        menuBtn.setAttribute('aria-expanded', String(isOpen));
-        mobileDrawer.classList.toggle('hidden', !isOpen);
-        hamburgerIcon.classList.toggle('hidden', isOpen);
-        closeIcon.classList.toggle('hidden', !isOpen);
-      }
-
-      if (menuBtn && mobileDrawer) {
-        menuBtn.addEventListener('click', () => {
-          const isCurrentlyOpen = !mobileDrawer.classList.contains('hidden');
-          setMobileMenuOpen(!isCurrentlyOpen);
-        });
-
-        mobileLinks.forEach((link) => {
-          link.addEventListener('click', () => setMobileMenuOpen(false));
-        });
-      }
-
-      // 2. Accessible Static Inquiry Modal
-      const modal = document.getElementById('inquiry-modal');
-      const modalTitle = document.getElementById('modal-title');
-      const modalCloseBtn = document.getElementById('modal-close-btn');
-      const inquiryForm = document.getElementById('inquiry-form');
-      const inquirySuccess = document.getElementById('inquiry-success');
-      const confirmationSummary = document.getElementById('confirmation-summary');
-      const successDoneBtn = document.getElementById('success-done-btn');
-      const openButtons = document.querySelectorAll('[data-open-modal]');
-
-      function openModal(titleText) {
-        if (titleText) modalTitle.textContent = titleText;
-        inquiryForm.classList.remove('hidden');
-        inquirySuccess.classList.add('hidden');
-        modal.classList.add('is-open');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-
-        setTimeout(() => {
-          const nameInput = document.getElementById('full-name');
-          if (nameInput) nameInput.focus();
-        }, 120);
-      }
-
-      function closeModal() {
-        modal.classList.remove('is-open');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-
-      openButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const title = btn.getAttribute('data-open-modal') || 'Enrol with Continuity Learning';
-          openModal(title);
-        });
-      });
-
-      if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
-      if (successDoneBtn) successDoneBtn.addEventListener('click', closeModal);
-
-      // Close on backdrop click
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) closeModal();
-      });
-
-      // Close on Escape key
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('is-open')) {
-          closeModal();
-        }
-      });
-
-      // 3. Client-Side Form Submission Confirmation
-      if (inquiryForm) {
-        inquiryForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const name = document.getElementById('full-name').value.trim() || 'there';
-          const subject = document.getElementById('subject').value;
-          const option = document.getElementById('campus').value;
-
-          confirmationSummary.textContent =
-            `Thanks, ${name}. Your inquiry for ${subject} (${option}) with Continuity Learning (Pty) Ltd has been noted. For a faster response, call or WhatsApp 061 415 0961 or email info@continuitylearning.com.`;
-
-          inquiryForm.classList.add('hidden');
-          inquirySuccess.classList.remove('hidden');
-          inquiryForm.reset();
-        });
-      }
-    })();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>

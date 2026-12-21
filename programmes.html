@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Programmes, Curriculum &amp; Rates | Continuity Learning (Pty) Ltd</title>
+  <meta name="description" content="Explore Continuity Learning's three tracks: High School Academy, University Quantitative Support, and Data Science &amp; Tech Mentorship. South African rates R250–R350/hr; international online sessions available." />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#site-footer" class="skip-link skip-footer">Skip to footer</a>
+
+  <!-- =========================
+       HEADER / NAVIGATION
+       ========================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+        <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+          <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
+        </svg>
+        <span class="brand-logo-text">
+          <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+          <span class="brand-logo-sub">LEARNING</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn is-active" aria-expanded="false" aria-haspopup="true">
+            Programmes
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel">
+            <div class="nav-dropdown-card">
+              <a href="programmes.html" class="nav-dropdown-item is-highlight">All Programmes &amp; Curriculum</a>
+              <a href="programmes.html?filter=high-school#tracks" class="nav-dropdown-item">High School Academy</a>
+              <a href="programmes.html?filter=university#tracks" class="nav-dropdown-item">University Quantitative Support</a>
+              <a href="programmes.html?filter=tech#tracks" class="nav-dropdown-item">Data Science &amp; Tech Mentorship</a>
+              <a href="programmes.html#rates" class="nav-dropdown-item has-divider">Tuition Rates (R250–R350/hr)</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="enrol.html#founder" class="nav-link">Founder &amp; Approach</a>
+        <a href="#rates" class="nav-link">Rates</a>
+        <a href="enrol.html#contact-direct" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="enrol.html#enrol-form" class="btn btn-sm btn-outline-white">
+          Enrol
+          <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg id="hamburger-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="close-icon" class="hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="Mobile Navigation" class="mobile-nav">
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Pages</p>
+          <div class="mobile-nav-grid">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="programmes.html" class="mobile-link is-active">Programmes</a>
+            <a href="enrol.html#founder" class="mobile-link">Founder &amp; Approach</a>
+            <a href="#rates" class="mobile-link">Tuition Rates</a>
+            <a href="enrol.html#contact-direct" class="mobile-link">Contact Details</a>
+          </div>
+        </div>
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Learning Tracks</p>
+          <div class="mobile-nav-grid">
+            <a href="programmes.html?filter=high-school#tracks" class="mobile-link">High School Academy</a>
+            <a href="programmes.html?filter=university#tracks" class="mobile-link">University Support</a>
+            <a href="programmes.html?filter=tech#tracks" class="mobile-link">Data Science &amp; ML</a>
+            <a href="#formats" class="mobile-link">Online &amp; In-Person</a>
+          </div>
+        </div>
+        <div>
+          <a href="enrol.html#enrol-form" class="mobile-link btn btn-md btn-green btn-full">
+            Enrol Now
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       MAIN CONTENT
+       ========================= -->
+  <main id="main-content">
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Programmes, Curriculum &amp; Rates</p>
+            <h1 class="hero-title hero-title-subpage">
+              Three Connected <span class="hero-accent">Learning Tracks</span>
+            </h1>
+            <p class="hero-lead">
+              Structured subject tutoring for high school learners, quantitative academic support for university degrees, and applied mentorship in Data Science and Machine Learning — taught from first principles.
+            </p>
+            <div class="hero-actions">
+              <a href="#rates" class="btn btn-md btn-green">
+                View tuition rates
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="enrol.html#enrol-form" class="btn btn-md btn-outline-white">
+                Enrol in a track
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-circle-desktop img-fallback-bg">
+              <img
+                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+                alt="Student working through quantitative coursework and notes"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-curve">
+        <svg viewBox="0 0 1440 160" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 110C380 180 960 155 1440 20V160H0V110Z" fill="#F4F7FA" />
+        </svg>
+      </div>
+    </section>
+
+    <div class="hero-circle-mobile">
+      <div class="hero-circle-mobile-frame img-fallback-bg">
+        <img
+          src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+          alt="Student working through quantitative coursework and notes"
+        />
+      </div>
+    </div>
+
+    <!-- 2. CURRICULUM TRACKS -->
+    <section id="tracks" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-navy">Curriculum Breakdown</p>
+          <h2 class="section-title">Select a learning track</h2>
+          <p class="section-subtitle">
+            Each programme is delivered with diagnostic assessment, clear worked examples, and structured practice sets tailored to your syllabus or project requirements.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="toolbar" aria-label="Filter programme tracks">
+          <button type="button" class="filter-btn is-active" data-track-filter="all" aria-pressed="true">All Programmes</button>
+          <button type="button" class="filter-btn" data-track-filter="high-school" aria-pressed="false">High School Academy</button>
+          <button type="button" class="filter-btn" data-track-filter="university" aria-pressed="false">University Support</button>
+          <button type="button" class="filter-btn" data-track-filter="tech" aria-pressed="false">Data Science &amp; Tech</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Track 1: High School -->
+          <article class="track-card" data-track-category="high-school">
+            <div>
+              <span class="track-tag">High School &middot; Grades 8–12</span>
+              <h3 class="track-title">High School Academy</h3>
+              <p class="track-summary">
+                Concept repair, weekly lesson reinforcement, and disciplined past-paper technique for CAPS, IEB, and international high school curricula.
+              </p>
+              <ul class="subject-list">
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Mathematics &amp; Mathematical Literacy</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Physical Sciences (Physics &amp; Chemistry)</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Life Sciences</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>English &amp; Languages</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Introductory Statistics &amp; Data Handling</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Additional school subjects on request</span>
+                </li>
+              </ul>
+            </div>
+            <a href="enrol.html?track=high-school#enrol-form" class="btn btn-md btn-outline-navy btn-full">
+              Enrol in High School Track
+            </a>
+          </article>
+
+          <!-- Track 2: University -->
+          <article class="track-card" data-track-category="university">
+            <div>
+              <span class="track-tag">Undergraduate &amp; Honours</span>
+              <h3 class="track-title">University Quantitative Support</h3>
+              <p class="track-summary">
+                Rigorous mathematical and statistical support for BSc, Engineering, Commerce, and Humanities students navigating university modules.
+              </p>
+              <ul class="subject-list">
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Mathematics &amp; Applied Mathematics</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Calculus &amp; Multivariable Calculus</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Linear Algebra &amp; Proof Technique</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Probability &amp; Mathematical Statistics</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Research &amp; Quantitative Methods</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Semester test &amp; exam preparation</span>
+                </li>
+              </ul>
+            </div>
+            <a href="enrol.html?track=university#enrol-form" class="btn btn-md btn-outline-navy btn-full">
+              Enrol in University Track
+            </a>
+          </article>
+
+          <!-- Track 3: Data Science & Tech -->
+          <article class="track-card accent-green" data-track-category="tech">
+            <div>
+              <span class="track-tag">Technical Mentorship</span>
+              <h3 class="track-title">Data Science &amp; Tech Training</h3>
+              <p class="track-summary">
+                Hands-on technical training rooted in Computer Science and mathematical foundations — built for university students and working professionals.
+              </p>
+              <ul class="subject-list">
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Python Programming &amp; Data Workflows</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>SQL &amp; Relational Database Management</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Data Science &amp; Applied Statistics</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Machine Learning &amp; Artificial Intelligence</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Data Analytics &amp; Visualisation</span>
+                </li>
+                <li>
+                  <span class="subject-dot"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg></span>
+                  <span>Microsoft Excel &amp; Advanced Analytics</span>
+                </li>
+              </ul>
+            </div>
+            <a href="enrol.html?track=tech#enrol-form" class="btn btn-md btn-navy btn-full">
+              Enrol in Tech Track
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FLEXIBLE DELIVERY FORMATS -->
+    <section id="formats" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-navy">Flexible Learning Options</p>
+          <h2 class="section-title">Accessible lessons in South Africa and online worldwide</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">One-on-One Sessions</h3>
+              <p class="feature-text">
+                Dedicated individual tuition paced around your exact syllabus, university module schedule, or coding milestones.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Small Group &amp; Cohort Programmes</h3>
+              <p class="feature-text">
+                Focused small-group lessons and personalised training cohorts for classmates, study partners, or professional teams.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Online Mentorship (SA &amp; International)</h3>
+              <p class="feature-text">
+                Interactive live sessions using shared digital whiteboards and code environments for learners across South Africa and abroad.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Face-to-Face Tutoring (South Africa)</h3>
+              <p class="feature-text">
+                In-person academic tutoring and structured workshops arranged locally within South Africa where schedules and location align.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TUITION RATES -->
+    <section id="rates" class="section">
+      <div class="container-narrow">
+        <div class="rates-panel">
+          <div class="rate-price-badge">
+            <p class="rate-price-label">South African Tuition</p>
+            <p class="rate-price-figure">R250 – R350</p>
+            <p class="rate-price-unit">per hour</p>
+            <p class="rate-price-note">
+              International online mentorship is available on enquiry — share your country, time zone, and track on our enrolment page for an exact rate.
+            </p>
+          </div>
+
+          <div>
+            <p class="eyebrow eyebrow-navy">Transparent Pricing</p>
+            <h2 class="section-title">Clear hourly rates matched to academic level</h2>
+            <p class="section-subtitle">
+              Your exact hourly rate within the R250–R350 range depends on academic level (high school, undergraduate university, or specialist technical mentorship), subject requirements, and whether lessons are one-on-one or in a small group.
+            </p>
+            <hr class="dashed-divider" />
+            <div class="action-row">
+              <a href="enrol.html#enrol-form" class="btn btn-md btn-navy">
+                Complete enrolment enquiry
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="enrol.html#founder" class="btn btn-md btn-outline-navy">
+                About the founder &amp; approach
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+            <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+              <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
+            </svg>
+            <span class="brand-logo-text">
+              <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+              <span class="brand-logo-sub">LEARNING</span>
+            </span>
+          </a>
+          <p class="footer-copy">
+            Copyright &copy; Continuity Learning (Pty) Ltd 2026. All Rights Reserved.
+          </p>
+          <div class="footer-legal">
+            <span>South Africa &amp; Online Internationally</span>
+          </div>
+
+          <div class="footer-cta-wrap">
+            <a href="enrol.html#enrol-form" class="btn btn-md btn-green">
+              Enrol
+              <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div>
+            <h3 class="footer-col-title">Academy</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="programmes.html">Programmes</a></li>
+              <li><a href="#rates">Tuition Rates</a></li>
+              <li><a href="enrol.html#founder">Founder &amp; Approach</a></li>
+              <li><a href="enrol.html#enrol-form">Enrol</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">High School</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=high-school#tracks">Mathematics &amp; Literacy</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Physical Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Life Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">English &amp; Languages</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Statistics</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">University &amp; Tech</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=university#tracks">Calculus &amp; Algebra</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Applied Mathematics</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Research Methods</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Data Science &amp; ML</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Python, SQL &amp; Excel</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Contact</h3>
+            <ul class="footer-list">
+              <li><a href="#formats">Online (SA &amp; Global)</a></li>
+              <li><a href="#formats">Face-to-Face (SA)</a></li>
+              <li><a href="tel:+27614150961" class="is-strong">061 415 0961</a></li>
+              <li><a href="https://wa.me/27614150961" target="_blank" rel="noopener">WhatsApp (+27 61 415 0961)</a></li>
+              <li><a href="mailto:info@continuitylearning.com" class="break-all">info@continuitylearning.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

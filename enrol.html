@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Founder Background, Enrolment &amp; Contact | Continuity Learning (Pty) Ltd</title>
+  <meta name="description" content="Founded by an educator with a BSc background in Mathematics, Computer Science, and Machine Learning. Submit your enrolment details and connect directly via WhatsApp (061 415 0961) or email." />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#site-footer" class="skip-link skip-footer">Skip to footer</a>
+
+  <!-- =========================
+       HEADER / NAVIGATION
+       ========================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+        <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+          <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
+        </svg>
+        <span class="brand-logo-text">
+          <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+          <span class="brand-logo-sub">LEARNING</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="desktop-nav">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            Programmes
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel">
+            <div class="nav-dropdown-card">
+              <a href="programmes.html" class="nav-dropdown-item is-highlight">All Programmes &amp; Curriculum</a>
+              <a href="programmes.html?filter=high-school#tracks" class="nav-dropdown-item">High School Academy</a>
+              <a href="programmes.html?filter=university#tracks" class="nav-dropdown-item">University Quantitative Support</a>
+              <a href="programmes.html?filter=tech#tracks" class="nav-dropdown-item">Data Science &amp; Tech Mentorship</a>
+              <a href="programmes.html#rates" class="nav-dropdown-item has-divider">Tuition Rates (R250–R350/hr)</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#founder" class="nav-link is-active" aria-current="page">Founder &amp; Approach</a>
+        <a href="programmes.html#rates" class="nav-link">Rates</a>
+        <a href="#contact-direct" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#enrol-form" class="btn btn-sm btn-green">
+          Enrol
+          <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg id="hamburger-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="close-icon" class="hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav aria-label="Mobile Navigation" class="mobile-nav">
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Pages</p>
+          <div class="mobile-nav-grid">
+            <a href="index.html" class="mobile-link">Home</a>
+            <a href="programmes.html" class="mobile-link">Programmes</a>
+            <a href="#founder" class="mobile-link is-active">Founder &amp; Approach</a>
+            <a href="programmes.html#rates" class="mobile-link">Tuition Rates</a>
+            <a href="#contact-direct" class="mobile-link">Contact Details</a>
+          </div>
+        </div>
+        <div class="mobile-nav-group">
+          <p class="mobile-nav-label">Learning Tracks</p>
+          <div class="mobile-nav-grid">
+            <a href="programmes.html?filter=high-school#tracks" class="mobile-link">High School Academy</a>
+            <a href="programmes.html?filter=university#tracks" class="mobile-link">University Support</a>
+            <a href="programmes.html?filter=tech#tracks" class="mobile-link">Data Science &amp; ML</a>
+            <a href="programmes.html#formats" class="mobile-link">Online &amp; In-Person</a>
+          </div>
+        </div>
+        <div>
+          <a href="#enrol-form" class="mobile-link btn btn-md btn-green btn-full">
+            Jump to Enrolment Form
+            <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       MAIN CONTENT
+       ========================= -->
+  <main id="main-content">
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Academic Credibility &amp; Enrolment</p>
+            <h1 class="hero-title hero-title-subpage">
+              Mentorship Built on <span class="hero-accent">Real Teaching</span>
+            </h1>
+            <p class="hero-lead">
+              Founded by an educator with classroom teaching experience and a <strong>BSc background in Mathematics, Computer Science, and Machine Learning</strong>. Complete your academic brief below to connect directly via WhatsApp or email.
+            </p>
+            <div class="hero-actions">
+              <a href="#enrol-form" class="btn btn-md btn-green">
+                Complete enrolment form
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#founder" class="btn btn-md btn-outline-white">
+                Read founder pedigree
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-circle-desktop img-fallback-bg">
+              <img
+                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80"
+                alt="Students learning in a supportive mentorship environment"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-curve">
+        <svg viewBox="0 0 1440 160" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 110C380 180 960 155 1440 20V160H0V110Z" fill="#F4F7FA" />
+        </svg>
+      </div>
+    </section>
+
+    <div class="hero-circle-mobile">
+      <div class="hero-circle-mobile-frame img-fallback-bg">
+        <img
+          src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80"
+          alt="Students learning in a supportive mentorship environment"
+        />
+      </div>
+    </div>
+
+    <!-- 2. FOUNDER CREDENTIALS & MENTORSHIP PHILOSOPHY -->
+    <section id="founder" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-navy">Founder Background &amp; Philosophy</p>
+          <h2 class="section-title">
+            Why an educator trained in Mathematics, Computer Science, and Machine Learning teaches differently
+          </h2>
+          <p class="section-subtitle">
+            Continuity Learning (Pty) Ltd was built to close the gap between school tutoring and higher-level quantitative work. When a mentor understands both classroom pedagogy and university-grade mathematics and computation, students stop relying on fragile shortcuts and start reasoning with confidence.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Classroom Teaching Experience</h3>
+              <p class="feature-text">
+                Structured lesson pacing, patient diagnostic questioning, and clear board work that meet each high school or university learner where they actually are.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">BSc Mathematics &amp; Science Rigour</h3>
+              <p class="feature-text">
+                Formal university training in Mathematics, Applied Mathematics, Statistics, and the sciences ensures high school concepts are taught in ways that hold up at degree level.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Computer Science &amp; Machine Learning</h3>
+              <p class="feature-text">
+                Technical mentorship in Python, SQL, Data Science, and Machine Learning connects linear algebra, calculus, and probability directly to real code and data problems.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="check-badge-outer">
+              <div class="check-badge-inner">
+                <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+            </div>
+            <div>
+              <h3 class="feature-title">Long-Term Academic Mentorship</h3>
+              <p class="feature-text">
+                Beyond subject marks, learners develop disciplined study habits, quantitative problem-solving technique, and academic independence that carry forward year after year.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STRUCTURED ENROLMENT FORM & DIRECT CONTACT -->
+    <section id="enrol-form" class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <p class="eyebrow eyebrow-navy">Enrolment &amp; Enquiries</p>
+          <h2 class="section-title">Start your learning plan</h2>
+          <p class="section-subtitle">
+            Enter your academic details below. Once completed, send your structured enrolment brief straight to Continuity Learning via WhatsApp or email so we can confirm availability and your exact hourly rate.
+          </p>
+        </div>
+
+        <div class="enrol-layout">
+          <!-- Left Column: Structured Lead-Capture Form -->
+          <div class="form-card">
+            <div class="form-card-header">
+              <p class="form-card-eyebrow">Continuity Learning (Pty) Ltd</p>
+              <h3 class="form-card-title">Student &amp; Programme Details</h3>
+            </div>
+
+            <div class="form-card-body">
+              <form id="enrolment-form" class="enrol-form" novalidate>
+                <div id="form-error-banner" class="form-error-banner hidden" role="alert">
+                  Please fill in your name, a valid email address, phone/WhatsApp number, and the subject or module you need help with.
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="enrol-name" class="form-label">Full Name *</label>
+                    <input id="enrol-name" name="fullName" type="text" required placeholder="e.g. Thabo Mokoena" class="form-control" />
+                  </div>
+                  <div>
+                    <label for="enrol-role" class="form-label">I am enquiring as a</label>
+                    <select id="enrol-role" name="role" class="form-control">
+                      <option value="Parent / Guardian">Parent / Guardian</option>
+                      <option value="High School Learner">High School Learner</option>
+                      <option value="University Student" selected>University Student</option>
+                      <option value="Working Professional">Working Professional</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="enrol-email" class="form-label">Email Address *</label>
+                    <input id="enrol-email" name="email" type="email" required placeholder="you@example.com" class="form-control" />
+                  </div>
+                  <div>
+                    <label for="enrol-phone" class="form-label">Phone / WhatsApp Number *</label>
+                    <input id="enrol-phone" name="phone" type="tel" required placeholder="e.g. 061 415 0961 or +44..." class="form-control" />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="enrol-region" class="form-label">Location</label>
+                    <select id="enrol-region" name="region" class="form-control">
+                      <option value="South Africa" selected>South Africa (R250–R350/hr)</option>
+                      <option value="International (Online)">International — Online (Rate on enquiry)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="enrol-track" class="form-label">Programme Track</label>
+                    <select id="enrol-track" name="track" class="form-control">
+                      <option value="High School Academy">High School Academy</option>
+                      <option value="University Quantitative Support">University Quantitative Support</option>
+                      <option value="Data Science & Tech Mentorship">Data Science &amp; Tech Mentorship</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div>
+                    <label for="enrol-subject" class="form-label">Subject, Module, or Topic *</label>
+                    <input id="enrol-subject" name="subject" type="text" required placeholder="e.g. Grade 12 Maths, First-Year Calculus, Python &amp; SQL" class="form-control" />
+                  </div>
+                  <div>
+                    <label for="enrol-format" class="form-label">Preferred Format</label>
+                    <select id="enrol-format" name="format" class="form-control">
+                      <option value="Online — One-on-One" selected>Online — One-on-One</option>
+                      <option value="Online — Small Group">Online — Small Group</option>
+                      <option value="Face-to-Face Tutoring (South Africa)">Face-to-Face Tutoring (South Africa)</option>
+                      <option value="Personalised Training Programme">Personalised Training Programme</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="enrol-goals" class="form-label">Grade / Year of Study, Curriculum &amp; Goals</label>
+                  <textarea id="enrol-goals" name="goals" rows="3" placeholder="Share your current grade or degree year, upcoming exams or project goals, and preferred weekly days/times..." class="form-control"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-lg btn-navy btn-full">
+                  Continue to WhatsApp or Email Handoff
+                  <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+                <p class="form-note">
+                  Your details stay in your browser and are formatted into a ready-to-send WhatsApp or email message to Continuity Learning.
+                </p>
+              </form>
+
+              <!-- Ready-to-Send External Handoff State -->
+              <div id="handoff-panel" class="handoff-panel hidden" aria-live="polite">
+                <div class="handoff-status">
+                  <div class="handoff-icon">
+                    <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="feature-title">Enrolment brief ready to send</h4>
+                    <p class="step-desc">Choose WhatsApp or Email below to send these details directly to our team.</p>
+                  </div>
+                </div>
+
+                <pre id="handoff-summary-box" class="handoff-summary-box"></pre>
+
+                <div class="handoff-actions">
+                  <a id="handoff-whatsapp-btn" href="https://wa.me/27614150961" target="_blank" rel="noopener" class="btn btn-md btn-green-solid">
+                    Send on WhatsApp
+                    <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </a>
+                  <a id="handoff-email-btn" href="mailto:info@continuitylearning.com" class="btn btn-md btn-navy">
+                    Send via Email
+                    <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </a>
+                </div>
+
+                <div class="handoff-secondary-row">
+                  <button id="handoff-copy-btn" type="button" class="text-btn">Copy brief to clipboard</button>
+                  <button id="handoff-edit-btn" type="button" class="text-btn">Edit details</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Direct Contact & Process -->
+          <aside id="contact-direct" class="sidebar-stack">
+            <div class="info-card info-card-dark">
+              <h3 class="info-card-title">Direct Contact</h3>
+              <div class="contact-detail-list">
+                <div>
+                  <p class="contact-detail-label">Call / WhatsApp (South Africa)</p>
+                  <p class="contact-detail-value"><a href="tel:+27614150961">061 415 0961</a></p>
+                  <p class="contact-detail-sub">International format: <a href="https://wa.me/27614150961" target="_blank" rel="noopener">+27 61 415 0961</a></p>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email</p>
+                  <p class="contact-detail-value break-all"><a href="mailto:info@continuitylearning.com">info@continuitylearning.com</a></p>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Tuition Rates</p>
+                  <p class="contact-detail-value">R250 – R350 per hour</p>
+                  <p class="contact-detail-sub">South African learners &middot; International online rates provided on enquiry.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <h3 class="info-card-title">How Enrolment Works</h3>
+              <div class="step-list">
+                <div class="step-item">
+                  <span class="step-num">1</span>
+                  <div>
+                    <h4 class="step-heading">Share your subject &amp; level</h4>
+                    <p class="step-desc">Complete the brief on this page and send it via WhatsApp or email.</p>
+                  </div>
+                </div>
+                <div class="step-item">
+                  <span class="step-num">2</span>
+                  <div>
+                    <h4 class="step-heading">Curriculum &amp; rate confirmation</h4>
+                    <p class="step-desc">We review your syllabus, module outline, or technical goals and confirm your hourly rate and schedule.</p>
+                  </div>
+                </div>
+                <div class="step-item">
+                  <span class="step-num">3</span>
+                  <div>
+                    <h4 class="step-heading">Begin structured sessions</h4>
+                    <p class="step-desc">Start weekly one-on-one or small-group lessons online (SA or international) or in person within South Africa.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer id="site-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" aria-label="Continuity Learning Home">
+            <svg class="brand-logo-svg" viewBox="0 0 64 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 28C11.3726 28 6 23.0751 6 17C6 10.9249 11.3726 6 18 6C24.5 6 28.5 11.5 32 17C35.5 22.5 39.5 28 46 28C52.6274 28 58 23.0751 58 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M32 17C35.5 11.5 39.5 6 46 6C52.6274 6 58 10.9249 58 17C58 23.0751 52.6274 28 46 28" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+              <path d="M18 28C24.5 28 28.5 22.5 32 17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M51 3L59 11L53 13L49 9L51 3Z" fill="#5EC269"/>
+            </svg>
+            <span class="brand-logo-text">
+              <span class="brand-wordmark brand-logo-top">CONTINUITY</span>
+              <span class="brand-logo-sub">LEARNING</span>
+            </span>
+          </a>
+          <p class="footer-copy">
+            Copyright &copy; Continuity Learning (Pty) Ltd 2026. All Rights Reserved.
+          </p>
+          <div class="footer-legal">
+            <span>South Africa &amp; Online Internationally</span>
+          </div>
+
+          <div class="footer-cta-wrap">
+            <a href="#enrol-form" class="btn btn-md btn-green">
+              Enrol
+              <svg class="icon-sm" fill="none" stroke="currentColor" stroke-width="2.75" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links-grid">
+          <div>
+            <h3 class="footer-col-title">Academy</h3>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="programmes.html">Programmes</a></li>
+              <li><a href="programmes.html#rates">Tuition Rates</a></li>
+              <li><a href="#founder">Founder &amp; Approach</a></li>
+              <li><a href="#enrol-form">Enrol</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">High School</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=high-school#tracks">Mathematics &amp; Literacy</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Physical Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Life Sciences</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">English &amp; Languages</a></li>
+              <li><a href="programmes.html?filter=high-school#tracks">Statistics</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">University &amp; Tech</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html?filter=university#tracks">Calculus &amp; Algebra</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Applied Mathematics</a></li>
+              <li><a href="programmes.html?filter=university#tracks">Research Methods</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Data Science &amp; ML</a></li>
+              <li><a href="programmes.html?filter=tech#tracks">Python, SQL &amp; Excel</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Contact</h3>
+            <ul class="footer-list">
+              <li><a href="programmes.html#formats">Online (SA &amp; Global)</a></li>
+              <li><a href="programmes.html#formats">Face-to-Face (SA)</a></li>
+              <li><a href="tel:+27614150961" class="is-strong">061 415 0961</a></li>
+              <li><a href="https://wa.me/27614150961" target="_blank" rel="noopener">WhatsApp (+27 61 415 0961)</a></li>
+              <li><a href="mailto:info@continuitylearning.com" class="break-all">info@continuitylearning.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
