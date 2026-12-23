@@ -1,0 +1,2279 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F2D5C" />
+
+  <title>Continuity Learning (Pty) Ltd | Academic Tutoring, University Support &amp; Tech Mentorship</title>
+  <meta name="description" content="Founded by a classroom educator with a BSc background in Mathematics, Computer Science, and Machine Learning. High school tutoring, university quantitative support, and Data Science mentorship in South Africa (R250–R350/hr) and online internationally." />
+  <meta name="keywords" content="Continuity Learning, Continuity Learning Pty Ltd, mathematics tutor South Africa, physical sciences tutoring, university calculus statistics tutor, data science mentorship, machine learning training, online tutoring" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Continuity Learning (Pty) Ltd | Where Learning Continues, Excellence Follows" />
+  <meta property="og:description" content="High school tutoring, university quantitative support, and Data Science mentorship led by a BSc Mathematics, Computer Science &amp; ML educator." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:locale" content="en_ZA" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Continuity Learning (Pty) Ltd",
+    "telephone": "+27614150961",
+    "email": "info@continuitylearning.com",
+    "description": "Academic tutoring, university quantitative support, and Data Science and Machine Learning mentorship founded by a BSc Mathematics and Computer Science educator.",
+    "priceRange": "R250 - R350 per hour",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "ZA"
+    },
+    "areaServed": [
+      "South Africa",
+      "International Online"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       Continuity Learning (Pty) Ltd — Design System
+       Combines index.html brand authority & real content with design2.html
+       editorial typography, calm spacing, and architectural hierarchy.
+       ========================================================================== */
+    :root {
+      --navy: #0F2D5C;
+      --navy-deep: #091E40;
+      --navy-footer: #06152E;
+      --green: #5EC269;
+      --green-dark: #257A4B;
+      --green-hover: #4CB058;
+      --tint-sage: #F2F6F3;
+      --tint-ice: #F5F7FA;
+      --paper: #FBFCFA;
+      --white: #FFFFFF;
+
+      --ink: #13253B;
+      --ink-body: #3E5266;
+      --ink-muted: #607285;
+      --line: #DDE5E2;
+      --line-strong: #C5D2CD;
+      --danger: #B91C1C;
+      --danger-bg: #FEF2F2;
+      --danger-border: #FECACA;
+
+      --shadow-sm: 0 2px 10px rgba(9, 30, 64, 0.04);
+      --shadow-md: 0 14px 36px -12px rgba(9, 30, 64, 0.12);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --max: 1180px;
+
+      --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+      --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    h1, h2, h3, h4, p { margin: 0; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      letter-spacing: -0.03em;
+      color: var(--navy);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--green-dark);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 200;
+      background: var(--white);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.875rem;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-md);
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 16px; }
+
+    .container {
+      width: min(var(--max), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .hidden { display: none !important; }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 14px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+    .eyebrow-light {
+      color: #88DDA2;
+    }
+
+    .section {
+      padding: 96px 0;
+    }
+    .section-tinted {
+      background: var(--tint-sage);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .section-ice {
+      background: var(--tint-ice);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .section-dark {
+      background: var(--navy-deep);
+      color: var(--white);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      line-height: 1.12;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .section-head p {
+      color: var(--ink-body);
+      font-size: 1.03rem;
+      line-height: 1.65;
+    }
+    .section-dark .section-head h2 { color: var(--white); }
+    .section-dark .section-head p { color: rgba(255, 255, 255, 0.72); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.2;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn-primary {
+      background: var(--green);
+      color: var(--navy-deep);
+      border-color: var(--green);
+    }
+    .btn-primary:hover {
+      background: #70CE7A;
+      border-color: #70CE7A;
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+    .btn-navy:hover {
+      background: #173F7A;
+      border-color: #173F7A;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border-color: rgba(15, 45, 92, 0.28);
+    }
+    .btn-outline:hover {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.36);
+    }
+    .btn-outline-light:hover {
+      background: var(--white);
+      color: var(--navy);
+      border-color: var(--white);
+    }
+
+    .btn-full { width: 100%; }
+    .btn-sm { padding: 10px 18px; font-size: 0.85rem; }
+
+    .icon-sm { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ==========================================================================
+       Header / Navigation
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(251, 252, 250, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-bar {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
+    }
+    .brand-svg {
+      width: 54px;
+      height: 30px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.04rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+    }
+    .brand-sub {
+      margin-top: 4px;
+      font-family: var(--font-display);
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.4em;
+      color: var(--green-dark);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 2.6vw, 34px);
+    }
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      transition: color 0.16s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--navy);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      color: var(--navy);
+      padding: 8px;
+      line-height: 0;
+    }
+    .menu-toggle svg { width: 22px; height: 22px; }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      padding: 18px 24px 24px;
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 0;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+    .mobile-drawer a:last-child {
+      border-bottom: 0;
+      margin-top: 14px;
+      text-align: center;
+      padding: 13px 20px;
+    }
+
+    /* ==========================================================================
+       Hero Section
+       ========================================================================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #091E40 0%, #0F2D5C 65%, #163E75 100%);
+      color: var(--white);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      right: -180px;
+      top: -280px;
+      width: 680px;
+      height: 680px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 0 0 90px rgba(255, 255, 255, 0.02);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 56px;
+      align-items: center;
+      padding: 84px 0 88px;
+    }
+
+    .hero h1 {
+      color: var(--white);
+      font-size: clamp(2.45rem, 4.9vw, 4.15rem);
+      line-height: 1.06;
+      font-weight: 800;
+      margin-bottom: 22px;
+      letter-spacing: -0.035em;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: #77D88A;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      line-height: 1.68;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 550px;
+      margin-bottom: 32px;
+    }
+    .hero-lead strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 220px));
+      gap: 12px;
+      align-items: stretch;
+    }
+    .hero-actions .btn {
+      width: 100%;
+    }
+
+    .hero-meta {
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 26px;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+    .hero-meta strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .hero-media {
+      margin: 0;
+    }
+    .hero-photo {
+      aspect-ratio: 4 / 4.2;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #17345E;
+      box-shadow: 0 28px 60px -20px rgba(0, 0, 0, 0.42);
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* ==========================================================================
+       Quiet Scope / Proof Strip
+       ========================================================================== */
+    .scope-strip {
+      background: var(--tint-sage);
+      border-bottom: 1px solid var(--line);
+    }
+    .scope-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .scope-item {
+      padding: 26px 28px;
+      border-right: 1px solid var(--line);
+    }
+    .scope-item:first-child { padding-left: 0; }
+    .scope-item:last-child { border-right: 0; padding-right: 0; }
+    .scope-label {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 4px;
+    }
+    .scope-item h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .scope-item p {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* ==========================================================================
+       Programmes & Curriculum Tracks
+       ========================================================================== */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+    .filter-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 8px 15px;
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink-body);
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .filter-tab:hover {
+      color: var(--navy);
+      background: var(--tint-sage);
+    }
+    .filter-tab.is-active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .track-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--navy);
+      border-radius: var(--radius-md);
+      padding: 30px 28px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .track-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+    .track-card.is-featured {
+      border-top-color: var(--green);
+    }
+
+    .track-index {
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 14px;
+    }
+    .track-card h3 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .track-desc {
+      font-size: 0.92rem;
+      color: var(--ink-body);
+      line-height: 1.58;
+      margin-bottom: 20px;
+    }
+
+    .subject-list {
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+      margin-bottom: 26px;
+      display: grid;
+      gap: 10px;
+    }
+    .subject-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.87rem;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .subject-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--green-dark);
+    }
+
+    /* ==========================================================================
+       Delivery Formats & Transparent Tuition Rates
+       ========================================================================== */
+    .rates-layout {
+      display: grid;
+      grid-template-columns: 0.86fr 1.14fr;
+      gap: 0;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rates-panel {
+      background: var(--navy);
+      color: var(--white);
+      padding: 44px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .rates-eyebrow {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #88DDA2;
+      margin-bottom: 14px;
+    }
+    .rates-figure {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 3.6vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .rates-unit {
+      font-size: 0.96rem;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 22px;
+    }
+    .rates-note {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.76);
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      margin-bottom: 28px;
+    }
+
+    .formats-panel {
+      padding: 44px 42px;
+    }
+    .formats-panel h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .formats-intro {
+      color: var(--ink-body);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+    .formats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .format-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+    .format-item p {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       Learning Library / Resources
+       ========================================================================== */
+    .resource-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+    .resource-top .section-head { margin-bottom: 0; }
+
+    .resource-tools {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .search-wrap {
+      flex: 1 1 260px;
+      position: relative;
+    }
+    .search-wrap svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+    .search-wrap input,
+    .resource-tools select {
+      height: 46px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 0 14px 0 42px;
+    }
+    .resource-tools select {
+      min-width: 176px;
+      padding: 0 14px;
+    }
+    .search-wrap input:focus,
+    .resource-tools select:focus {
+      outline: none;
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(15, 45, 92, 0.1);
+    }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .resource-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      min-height: 215px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .resource-card:hover {
+      border-color: var(--line-strong);
+      box-shadow: var(--shadow-sm);
+    }
+    .resource-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .resource-type { color: var(--green-dark); }
+    .resource-level { color: var(--ink-muted); font-weight: 600; }
+
+    .resource-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .resource-card p {
+      font-size: 0.87rem;
+      color: var(--ink-body);
+      line-height: 1.55;
+      margin-bottom: 18px;
+    }
+    .resource-foot {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    .text-link {
+      background: none;
+      border: 0;
+      padding: 2px 0;
+      font-family: var(--font-display);
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--navy);
+      transition: color 0.15s ease;
+    }
+    .text-link:hover { color: var(--green-dark); }
+
+    .empty-state {
+      display: none;
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 24px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      color: var(--ink-muted);
+    }
+
+    .resource-disclaimer {
+      margin-top: 18px;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* ==========================================================================
+       Founder Background & Teaching Philosophy
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.88fr 1.12fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .about-figure { margin: 0; }
+    .about-photo {
+      aspect-ratio: 4 / 4.5;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      background: #E2E9E6;
+      border: 1px solid var(--line);
+    }
+    .about-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .about-caption {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .about-copy h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.14;
+      margin-bottom: 18px;
+    }
+    .about-copy > p {
+      color: var(--ink-body);
+      font-size: 1rem;
+      line-height: 1.68;
+      margin-bottom: 16px;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px 28px;
+      margin-top: 30px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+    .pillar h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--navy);
+    }
+    .pillar p {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    .about-cta {
+      margin-top: 32px;
+    }
+
+    /* ==========================================================================
+       Process Band (Dark Navy)
+       ========================================================================== */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .step-item {
+      padding: 28px 24px 4px 0;
+      margin-right: 24px;
+      border-right: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .step-item:last-child {
+      border-right: 0;
+      margin-right: 0;
+      padding-right: 0;
+    }
+    .step-num {
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #88DDA2;
+      display: block;
+      margin-bottom: 14px;
+    }
+    .step-item h3 {
+      color: var(--white);
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .step-item p {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       Enrolment Form & Direct Contact
+       ========================================================================== */
+    .enrol-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 60px;
+      align-items: start;
+    }
+    .enrol-info h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.14;
+      margin-bottom: 14px;
+    }
+    .enrol-info > p {
+      color: var(--ink-body);
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 30px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 18px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+    }
+    .contact-icon svg { width: 18px; height: 18px; }
+    .contact-item small {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+    .contact-item a,
+    .contact-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+      word-break: break-word;
+    }
+    .contact-item a:hover { color: var(--green-dark); }
+    .contact-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+    .form-card-head {
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .form-card-head h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .form-card-head p {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .field {
+      margin-bottom: 18px;
+    }
+    .field label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      background: #FCFDFC;
+      color: var(--ink);
+      padding: 11px 13px;
+      font-size: 0.93rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .field textarea {
+      min-height: 98px;
+      resize: vertical;
+    }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--navy);
+      background: var(--white);
+      box-shadow: 0 0 0 3px rgba(15, 45, 92, 0.1);
+    }
+    .field .is-invalid {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .form-error {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+    }
+
+    .form-note {
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* Handoff panel */
+    .handoff-head {
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .handoff-head h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      margin-bottom: 4px;
+    }
+    .handoff-head p {
+      font-size: 0.88rem;
+      color: var(--ink-body);
+    }
+    .handoff-box {
+      background: var(--tint-ice);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 0 0 20px;
+    }
+    .handoff-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .handoff-secondary {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* ==========================================================================
+       Footer
+       ========================================================================== */
+    .site-footer {
+      background: var(--navy-footer);
+      color: var(--white);
+      padding: 58px 0 28px;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 44px;
+      padding-bottom: 40px;
+    }
+    .footer-brand .brand-name { color: var(--white); }
+    .footer-brand .brand-sub { color: #7CD68B; }
+    .footer-desc {
+      max-width: 320px;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.62);
+      margin-top: 16px;
+    }
+    .footer-cols {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(120px, 1fr));
+      gap: 40px;
+    }
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .footer-col a {
+      display: block;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 9px;
+      transition: color 0.15s ease;
+    }
+    .footer-col a:hover { color: #88DDA2; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* ==========================================================================
+       Resource Modal
+       ========================================================================== */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(6, 21, 46, 0.66);
+      padding: 20px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-backdrop.is-open { display: flex; }
+    .modal {
+      width: min(470px, 100%);
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28);
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: transparent;
+      border: 0;
+      font-size: 1.5rem;
+      line-height: 1;
+      color: var(--ink-muted);
+      padding: 4px 8px;
+    }
+    .modal-close:hover { color: var(--navy); }
+    .modal-label {
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .modal h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .modal p {
+      font-size: 0.92rem;
+      color: var(--ink-body);
+      line-height: 1.62;
+      margin-bottom: 24px;
+    }
+
+    /* ==========================================================================
+       Responsive Breakpoints
+       ========================================================================== */
+    @media (max-width: 980px) {
+      .hero-inner {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 36px;
+        padding: 68px 0 72px;
+      }
+      .tracks-grid,
+      .resource-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .rates-layout,
+      .about-grid,
+      .enrol-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .rates-layout { gap: 0; }
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 28px;
+      }
+      .step-item:nth-child(2) { border-right: 0; margin-right: 0; padding-right: 0; }
+      .footer-top { flex-direction: column; }
+    }
+
+    @media (max-width: 760px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .nav-links, .nav-actions .btn { display: none; }
+      .menu-toggle { display: inline-flex; }
+
+      .section { padding: 72px 0; }
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding: 56px 0 60px;
+        gap: 36px;
+      }
+      .hero-photo { aspect-ratio: 16 / 10; }
+      .scope-grid { grid-template-columns: 1fr; }
+      .scope-item,
+      .scope-item:first-child {
+        padding: 18px 0;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .scope-item:last-child { border-bottom: 0; }
+      .resource-top { flex-direction: column; align-items: flex-start; }
+      .formats-panel, .rates-panel, .form-card { padding: 28px 24px; }
+    }
+
+    @media (max-width: 560px) {
+      .tracks-grid,
+      .resource-grid,
+      .formats-grid,
+      .pillars,
+      .form-row,
+      .handoff-actions,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .step-item,
+      .step-item:nth-child(2) {
+        border-right: 0;
+        margin-right: 0;
+        padding: 20px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      }
+      .step-item:last-child { border-bottom: 0; padding-bottom: 0; }
+      .hero-actions {
+        grid-template-columns: 1fr;
+      }
+      .footer-cols { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================
+       HEADER / NAVIGATION
+       ========================= -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#home" class="brand" aria-label="Continuity Learning Home">
+        <svg class="brand-svg" viewBox="0 0 76 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M34 24 C27 11, 8 11, 8 24 C8 37, 27 37, 34 24" stroke="#0F2D5C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M34 24 C39.5 34.2, 54.5 35.5, 59 26.5 C61 22.5, 60.5 18.8, 58.6 16.2" stroke="#0F2D5C" stroke-width="5" stroke-linecap="round"/>
+          <path d="M34 24 C39.2 14.4, 47.2 11.4, 54.2 14.4" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+          <g transform="translate(53.2, 16.8) rotate(-42)">
+            <path d="M0 0 L6.8 -3 L6.8 3 Z" fill="#0F2D5C"/>
+            <rect x="7.6" y="-3" width="13.2" height="6" rx="1.6" fill="#0F2D5C"/>
+            <rect x="10.2" y="-3" width="2.2" height="6" fill="#5EC269"/>
+            <line x1="1" y1="0" x2="4.6" y2="0" stroke="#FBFCFA" stroke-width="1" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">CONTINUITY</span>
+          <span class="brand-sub">LEARNING</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#programmes">Programmes</a>
+        <a href="#rates">Rates</a>
+        <a href="#resources">Resources</a>
+        <a href="#approach">Approach</a>
+        <a href="#enrol">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#enrol" class="btn btn-sm btn-navy">
+          Enrol now
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/>
+          </svg>
+        </a>
+        <button id="menuToggle" type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg id="iconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="iconClose" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#programmes">Programmes</a>
+      <a href="#rates">Tuition Rates</a>
+      <a href="#resources">Learning Library</a>
+      <a href="#approach">Founder &amp; Approach</a>
+      <a href="#enrol">Contact</a>
+      <a href="#enrol" class="btn btn-primary btn-full">Enrol now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 1. HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow eyebrow-light">Continuity Learning (Pty) Ltd</span>
+          <h1>Where learning continues. <em>Excellence follows.</em></h1>
+          <p class="hero-lead">
+            Founded by a classroom educator with a <strong>BSc background in Mathematics, Computer Science, and Machine Learning</strong> — guiding high school learners, university students, and working professionals across South Africa and online internationally.
+          </p>
+          <div class="hero-actions">
+            <a href="#programmes" class="btn btn-primary">
+              Explore programmes
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#enrol" class="btn btn-outline-light">Enrol or enquire</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>R250–R350/hr</strong> · South Africa</span>
+            <span><strong>Online worldwide</strong> &amp; in-person SA</span>
+            <span><strong>061 415 0961</strong> · Call / WhatsApp</span>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-photo">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1100&q=85"
+              alt="Students collaborating during a structured academic study session"
+            />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. SCOPE STRIP -->
+    <section class="scope-strip" aria-label="Core academic tracks">
+      <div class="container scope-grid">
+        <div class="scope-item">
+          <p class="scope-label">Grades 8–12</p>
+          <h3>High School Academy</h3>
+          <p>CAPS, IEB, and international subject tutoring focused on concept clarity and exam technique.</p>
+        </div>
+        <div class="scope-item">
+          <p class="scope-label">Undergraduate &amp; Honours</p>
+          <h3>University Support</h3>
+          <p>Quantitative guidance for Calculus, Linear Algebra, Statistics, and Applied Mathematics.</p>
+        </div>
+        <div class="scope-item">
+          <p class="scope-label">Applied Technical Skills</p>
+          <h3>Data Science &amp; Tech</h3>
+          <p>Practical mentorship in Python, SQL, Machine Learning, Analytics, and Advanced Excel.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROGRAMMES & CURRICULUM -->
+    <section class="section" id="programmes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Programmes &amp; Curriculum</span>
+          <h2>Structured support from school classrooms to technical careers.</h2>
+          <p>Each track is delivered with diagnostic assessment, clear worked examples, and structured practice matched to your syllabus, university module, or project goals.</p>
+        </div>
+
+        <div class="filter-tabs" role="toolbar" aria-label="Filter programmes">
+          <button type="button" class="filter-tab is-active" data-track-filter="all" aria-pressed="true">All programmes</button>
+          <button type="button" class="filter-tab" data-track-filter="high-school" aria-pressed="false">High School Academy</button>
+          <button type="button" class="filter-tab" data-track-filter="university" aria-pressed="false">University Support</button>
+          <button type="button" class="filter-tab" data-track-filter="tech" aria-pressed="false">Data Science &amp; Tech</button>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card" data-track-category="high-school">
+            <div>
+              <p class="track-index">01 / High School</p>
+              <h3>High School Academy</h3>
+              <p class="track-desc">Concept repair, weekly lesson reinforcement, and disciplined past-paper technique for Grades 8–12 learners.</p>
+              <ul class="subject-list">
+                <li>Mathematics &amp; Mathematical Literacy</li>
+                <li>Physical Sciences (Physics &amp; Chemistry)</li>
+                <li>Life Sciences</li>
+                <li>English &amp; Languages</li>
+                <li>Introductory Statistics &amp; Data Handling</li>
+                <li>Additional school subjects on request</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline btn-full js-select-track" data-track="High School Academy">
+              Enquire for High School
+            </button>
+          </article>
+
+          <article class="track-card" data-track-category="university">
+            <div>
+              <p class="track-index">02 / Higher Education</p>
+              <h3>University Quantitative Support</h3>
+              <p class="track-desc">Rigorous mathematical and statistical support for BSc, Engineering, Commerce, and Humanities modules.</p>
+              <ul class="subject-list">
+                <li>Mathematics &amp; Applied Mathematics</li>
+                <li>Calculus &amp; Multivariable Calculus</li>
+                <li>Linear Algebra &amp; Proof Technique</li>
+                <li>Probability &amp; Mathematical Statistics</li>
+                <li>Research &amp; Quantitative Methods</li>
+                <li>Semester test &amp; examination preparation</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-outline btn-full js-select-track" data-track="University Quantitative Support">
+              Enquire for University
+            </button>
+          </article>
+
+          <article class="track-card is-featured" data-track-category="tech">
+            <div>
+              <p class="track-index">03 / Digital &amp; Data Skills</p>
+              <h3>Data Science &amp; Tech Mentorship</h3>
+              <p class="track-desc">Hands-on technical training rooted in Computer Science and mathematical foundations for students and professionals.</p>
+              <ul class="subject-list">
+                <li>Python Programming &amp; Data Workflows</li>
+                <li>SQL &amp; Relational Database Management</li>
+                <li>Data Science &amp; Applied Statistics</li>
+                <li>Machine Learning &amp; Artificial Intelligence</li>
+                <li>Data Analytics &amp; Visualisation</li>
+                <li>Microsoft Excel &amp; Advanced Analytics</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-navy btn-full js-select-track" data-track="Data Science & Tech Mentorship">
+              Enquire for Tech Track
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. RATES & DELIVERY FORMATS -->
+    <section class="section section-ice" id="rates">
+      <div class="container">
+        <div class="rates-layout">
+          <div class="rates-panel">
+            <div>
+              <p class="rates-eyebrow">Transparent Tuition</p>
+              <p class="rates-figure">R250 – R350</p>
+              <p class="rates-unit">per hour (South African learners)</p>
+              <p class="rates-note">
+                Your exact hourly rate depends on academic level, subject requirements, and whether lessons are one-on-one or in a small group. Online mentorship is also open to international learners — share your country and time zone for an exact quote.
+              </p>
+            </div>
+            <div>
+              <a href="#enrol" class="btn btn-primary btn-full">Request your rate &amp; schedule</a>
+            </div>
+          </div>
+
+          <div class="formats-panel">
+            <span class="eyebrow">Flexible Delivery</span>
+            <h3>Accessible lessons in South Africa and online worldwide</h3>
+            <p class="formats-intro">Choose the learning format that fits your timetable, syllabus, and preferred way of working.</p>
+            <div class="formats-grid">
+              <div class="format-item">
+                <strong>One-on-One Sessions</strong>
+                <p>Individual tuition paced around your exact syllabus, university module schedule, or coding milestones.</p>
+              </div>
+              <div class="format-item">
+                <strong>Small Groups &amp; Cohorts</strong>
+                <p>Focused small-group lessons and tailored training cohorts for classmates, study partners, or teams.</p>
+              </div>
+              <div class="format-item">
+                <strong>Online (SA &amp; International)</strong>
+                <p>Interactive live sessions with shared digital whiteboards and code environments across time zones.</p>
+              </div>
+              <div class="format-item">
+                <strong>Face-to-Face (South Africa)</strong>
+                <p>In-person academic tutoring and structured workshops arranged locally where schedules align.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEARNING LIBRARY / RESOURCES -->
+    <section class="section section-tinted" id="resources">
+      <div class="container">
+        <div class="resource-top">
+          <div class="section-head">
+            <span class="eyebrow">The Learning Library</span>
+            <h2>Useful resources. Clearer progress.</h2>
+            <p>A dedicated space for worksheets, past papers, and study guides. Filter by subject or resource type to see sample material.</p>
+          </div>
+          <a href="#enrol" class="btn btn-navy">Request a resource</a>
+        </div>
+
+        <div class="resource-tools" role="search">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-4-4"/>
+            </svg>
+            <input id="resourceSearch" type="search" placeholder="Search worksheets, guides, or subjects..." aria-label="Search resources" />
+          </div>
+          <select id="subjectFilter" aria-label="Filter by subject">
+            <option value="all">All subjects</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="english">English</option>
+            <option value="technology">Technology</option>
+          </select>
+          <select id="typeFilter" aria-label="Filter by resource type">
+            <option value="all">All resource types</option>
+            <option value="worksheet">Worksheets</option>
+            <option value="past paper">Past papers</option>
+            <option value="study guide">Study guides</option>
+          </select>
+        </div>
+
+        <div class="resource-grid" id="resourceGrid">
+          <article class="resource-card" data-subject="mathematics" data-type="worksheet" data-search="mathematics algebra practice worksheet">
+            <div class="resource-meta">
+              <span class="resource-type">Worksheet</span>
+              <span class="resource-level">Senior Phase</span>
+            </div>
+            <h3>Algebra practice</h3>
+            <p>Structured exercises covering expressions, linear equations, and core algebraic reasoning.</p>
+            <div class="resource-foot">
+              <span>Mathematics</span>
+              <button type="button" class="text-link resource-view" data-title="Algebra practice" data-subject="Mathematics — Algebra worksheet" data-info="Sample resource listing. Enquire below and we will share the approved practice worksheet tailored to your grade level.">View details</button>
+            </div>
+          </article>
+
+          <article class="resource-card" data-subject="science" data-type="past paper" data-search="physical sciences examination question paper physics chemistry">
+            <div class="resource-meta">
+              <span class="resource-type">Past Paper</span>
+              <span class="resource-level">FET Phase</span>
+            </div>
+            <h3>Physical Sciences revision</h3>
+            <p>Examination-style questions supporting structured revision across mechanics and chemistry.</p>
+            <div class="resource-foot">
+              <span>Physical Sciences</span>
+              <button type="button" class="text-link resource-view" data-title="Physical Sciences revision" data-subject="Physical Sciences — Revision paper" data-info="Sample resource listing. Enquire below to request past-paper revision sets matched to CAPS or IEB curricula.">View details</button>
+            </div>
+          </article>
+
+          <article class="resource-card" data-subject="english" data-type="study guide" data-search="english language study guide comprehension writing">
+            <div class="resource-meta">
+              <span class="resource-type">Study Guide</span>
+              <span class="resource-level">All Levels</span>
+            </div>
+            <h3>English study guide</h3>
+            <p>A clear framework for language development, reading comprehension, and structured writing.</p>
+            <div class="resource-foot">
+              <span>English</span>
+              <button type="button" class="text-link resource-view" data-title="English study guide" data-subject="English — Study guide" data-info="Sample resource listing. Enquire below to receive the approved language and comprehension study material.">View details</button>
+            </div>
+          </article>
+
+          <article class="resource-card" data-subject="mathematics" data-type="past paper" data-search="statistics mathematics past examination paper probability university">
+            <div class="resource-meta">
+              <span class="resource-type">Past Paper</span>
+              <span class="resource-level">University</span>
+            </div>
+            <h3>Introductory Statistics</h3>
+            <p>Worked practice questions covering probability distributions, inference, and quantitative reasoning.</p>
+            <div class="resource-foot">
+              <span>Statistics</span>
+              <button type="button" class="text-link resource-view" data-title="Introductory Statistics" data-subject="Statistics — University practice set" data-info="Sample resource listing. Enquire below to request statistics practice papers suited to your university module.">View details</button>
+            </div>
+          </article>
+
+          <article class="resource-card" data-subject="technology" data-type="worksheet" data-search="python programming technology worksheet data science sql">
+            <div class="resource-meta">
+              <span class="resource-type">Worksheet</span>
+              <span class="resource-level">Technology</span>
+            </div>
+            <h3>Python fundamentals</h3>
+            <p>Hands-on exercises covering variables, data types, control flow, and basic data manipulation.</p>
+            <div class="resource-foot">
+              <span>Programming</span>
+              <button type="button" class="text-link resource-view" data-title="Python fundamentals" data-subject="Python — Fundamentals worksheet" data-info="Sample resource listing. Enquire below to access introductory Python notebooks and exercises from our technical track.">View details</button>
+            </div>
+          </article>
+
+          <article class="resource-card" data-subject="science" data-type="study guide" data-search="life sciences study guide biology fet">
+            <div class="resource-meta">
+              <span class="resource-type">Study Guide</span>
+              <span class="resource-level">FET Phase</span>
+            </div>
+            <h3>Life Sciences essentials</h3>
+            <p>Concise revision support for key biological concepts, terminology, and exam preparation.</p>
+            <div class="resource-foot">
+              <span>Life Sciences</span>
+              <button type="button" class="text-link resource-view" data-title="Life Sciences essentials" data-subject="Life Sciences — Study guide" data-info="Sample resource listing. Enquire below to request the approved Life Sciences revision notes and guides.">View details</button>
+            </div>
+          </article>
+
+          <div class="empty-state" id="emptyState">
+            No resources match your search. Try a different keyword or clear the filters.
+          </div>
+        </div>
+
+        <p class="resource-disclaimer">
+          Resource cards shown above represent sample curriculum categories. Approved downloadable documents are provided directly upon enrolment or enquiry.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. FOUNDER & TEACHING APPROACH -->
+    <section class="section" id="approach">
+      <div class="container about-grid">
+        <figure class="about-figure">
+          <div class="about-photo">
+            <img
+              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=950&q=85"
+              alt="Focused student solving mathematics problems in a workbook"
+            />
+          </div>
+          <figcaption class="about-caption">
+            First-principles teaching built for lasting comprehension, not short-term memorisation.
+          </figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <span class="eyebrow">Founder &amp; Approach</span>
+          <h2>Classroom teaching clarity backed by BSc quantitative depth.</h2>
+          <p>
+            Many school tutors stop at memorised exam rules, while industry specialists often struggle to explain foundational ideas clearly. Continuity Learning (Pty) Ltd closes that gap by uniting experienced classroom teaching with formal university training in Mathematics, Computer Science, Data Science, and Machine Learning.
+          </p>
+          <p>
+            Every lesson identifies where understanding broke down, rebuilds the underlying concept carefully, and strengthens fluency through disciplined practice — giving learners a standard of work that holds up from Grade 8 through university and technical careers.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <h3>Classroom Teaching Experience</h3>
+              <p>Structured pacing, diagnostic questioning, and clear worked examples tailored to each learner.</p>
+            </div>
+            <div class="pillar">
+              <h3>BSc Mathematics &amp; Science</h3>
+              <p>Formal training in Mathematics, Applied Mathematics, and Statistics so school concepts scale to degree level.</p>
+            </div>
+            <div class="pillar">
+              <h3>Computer Science &amp; ML</h3>
+              <p>Python, SQL, and Machine Learning mentorship connecting theory directly to real data and code.</p>
+            </div>
+            <div class="pillar">
+              <h3>Long-Term Academic Continuity</h3>
+              <p>Independent problem-solving habits and consistent standards carried forward year after year.</p>
+            </div>
+          </div>
+
+          <div class="about-cta">
+            <a href="#enrol" class="btn btn-navy">Start a conversation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PROCESS -->
+    <section class="section section-dark" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow eyebrow-light">How Enrolment Works</span>
+          <h2 id="process-heading">A clear path from enquiry to structured lessons.</h2>
+          <p>Tell us what you are working towards and we will confirm the right track, schedule, and hourly rate.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">STEP 01</span>
+            <h3>Share your brief</h3>
+            <p>Submit your subject, academic level, curriculum, and preferred learning format below.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">STEP 02</span>
+            <h3>Curriculum &amp; rate review</h3>
+            <p>We review your syllabus or module outline and confirm availability and your exact hourly rate.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">STEP 03</span>
+            <h3>Begin lessons</h3>
+            <p>Start one-on-one or small-group sessions online (SA or global) or face-to-face in South Africa.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">STEP 04</span>
+            <h3>Keep progressing</h3>
+            <p>Track mastery over time with targeted practice sets and structured exam or project preparation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ENROLMENT & CONTACT -->
+    <section class="section" id="enrol">
+      <div class="container enrol-grid">
+        <div class="enrol-info">
+          <span class="eyebrow">Enrolment &amp; Enquiries</span>
+          <h2>Start your learning plan with a direct enquiry.</h2>
+          <p>
+            Complete your academic details to generate a ready-to-send brief for WhatsApp or email. We respond directly to confirm availability, lesson format, and exact tuition rates.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 3.2 2 2 0 0 1 4.1 1h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7.1 9.3a16 16 0 0 0 6 6l1.9-1.9a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 1.6Z"/>
+                </svg>
+              </span>
+              <div>
+                <small>Call / WhatsApp (South Africa)</small>
+                <a href="tel:+27614150961">061 415 0961</a>
+                <span class="contact-sub">International: <a href="https://wa.me/27614150961" target="_blank" rel="noopener" style="display:inline;font-weight:500;">+27 61 415 0961</a></span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-10 6L2 7"/>
+                </svg>
+              </span>
+              <div>
+                <small>Email</small>
+                <a href="mailto:info@continuitylearning.com">info@continuitylearning.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <div>
+                <small>Tuition Rates</small>
+                <strong>R250 – R350 per hour</strong>
+                <span class="contact-sub">South Africa · International online quoted on enquiry</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-card-head">
+            <h3>Student &amp; Programme Details</h3>
+            <p>Fill in your brief below to hand off directly via WhatsApp or email.</p>
+          </div>
+
+          <form id="enrolmentForm" novalidate>
+            <div id="formError" class="form-error hidden" role="alert">
+              Please enter your name, a valid email address, phone/WhatsApp number, and the subject or module you need help with.
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="enrolName">Full name *</label>
+                <input id="enrolName" name="fullName" type="text" placeholder="e.g. Thabo Mokoena" required />
+              </div>
+              <div class="field">
+                <label for="enrolRole">I am enquiring as a</label>
+                <select id="enrolRole" name="role">
+                  <option value="Parent / Guardian">Parent / Guardian</option>
+                  <option value="High School Learner">High School Learner</option>
+                  <option value="University Student" selected>University Student</option>
+                  <option value="Working Professional">Working Professional</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="enrolEmail">Email address *</label>
+                <input id="enrolEmail" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="enrolPhone">Phone / WhatsApp *</label>
+                <input id="enrolPhone" name="phone" type="tel" placeholder="e.g. 061 415 0961" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="enrolRegion">Location</label>
+                <select id="enrolRegion" name="region">
+                  <option value="South Africa" selected>South Africa (R250–R350/hr)</option>
+                  <option value="International (Online)">International — Online (Rate on enquiry)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="enrolTrack">Programme track</label>
+                <select id="enrolTrack" name="track">
+                  <option value="High School Academy">High School Academy</option>
+                  <option value="University Quantitative Support">University Quantitative Support</option>
+                  <option value="Data Science & Tech Mentorship">Data Science &amp; Tech Mentorship</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="enrolSubject">Subject, module, or topic *</label>
+                <input id="enrolSubject" name="subject" type="text" placeholder="e.g. Grade 12 Maths, Calculus, Python" required />
+              </div>
+              <div class="field">
+                <label for="enrolFormat">Preferred format</label>
+                <select id="enrolFormat" name="format">
+                  <option value="Online — One-on-One" selected>Online — One-on-One</option>
+                  <option value="Online — Small Group">Online — Small Group</option>
+                  <option value="Face-to-Face Tutoring (South Africa)">Face-to-Face Tutoring (South Africa)</option>
+                  <option value="Personalised Training Programme">Personalised Training Programme</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="enrolGoals">Grade / year of study, curriculum &amp; goals</label>
+              <textarea id="enrolGoals" name="goals" placeholder="Share your current grade or degree year, upcoming tests or project goals, and preferred weekly times..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-navy btn-full">
+              Prepare enrolment brief
+            </button>
+            <p class="form-note">
+              Your details stay in your browser and are formatted into a ready-to-send WhatsApp or email message. Nothing is stored on this page.
+            </p>
+          </form>
+
+          <div id="handoffPanel" class="hidden" aria-live="polite">
+            <div class="handoff-head">
+              <h4>Enrolment brief ready to send</h4>
+              <p>Choose WhatsApp or Email below to send these details straight to Continuity Learning.</p>
+            </div>
+            <pre id="handoffSummary" class="handoff-box"></pre>
+            <div class="handoff-actions">
+              <a id="handoffWhatsapp" href="https://wa.me/27614150961" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                Send on WhatsApp
+              </a>
+              <a id="handoffEmail" href="mailto:info@continuitylearning.com" class="btn btn-navy btn-full">
+                Send via Email
+              </a>
+            </div>
+            <div class="handoff-secondary">
+              <button type="button" id="handoffCopy" class="text-link">Copy brief to clipboard</button>
+              <button type="button" id="handoffEdit" class="text-link">Edit details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="Continuity Learning Home">
+            <svg class="brand-svg" viewBox="0 0 76 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M34 24 C27 11, 8 11, 8 24 C8 37, 27 37, 34 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M34 24 C39.5 34.2, 54.5 35.5, 59 26.5 C61 22.5, 60.5 18.8, 58.6 16.2" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+              <path d="M34 24 C39.2 14.4, 47.2 11.4, 54.2 14.4" stroke="#5EC269" stroke-width="5" stroke-linecap="round"/>
+              <g transform="translate(53.2, 16.8) rotate(-42)">
+                <path d="M0 0 L6.8 -3 L6.8 3 Z" fill="#FFFFFF"/>
+                <rect x="7.6" y="-3" width="13.2" height="6" rx="1.6" fill="#FFFFFF"/>
+                <rect x="10.2" y="-3" width="2.2" height="6" fill="#5EC269"/>
+                <line x1="1" y1="0" x2="4.6" y2="0" stroke="#06152E" stroke-width="1" stroke-linecap="round"/>
+              </g>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">CONTINUITY</span>
+              <span class="brand-sub">LEARNING</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Academic tutoring, university quantitative support, and Data Science mentorship across South Africa and online internationally.
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Academy</h4>
+            <a href="#programmes">Programmes</a>
+            <a href="#rates">Tuition Rates</a>
+            <a href="#resources">Learning Library</a>
+            <a href="#approach">Founder &amp; Approach</a>
+          </div>
+          <div class="footer-col">
+            <h4>Tracks</h4>
+            <a href="#programmes" class="js-filter-jump" data-filter="high-school">High School Academy</a>
+            <a href="#programmes" class="js-filter-jump" data-filter="university">University Support</a>
+            <a href="#programmes" class="js-filter-jump" data-filter="tech">Data Science &amp; ML</a>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="tel:+27614150961">061 415 0961</a>
+            <a href="https://wa.me/27614150961" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:info@continuitylearning.com">info@continuitylearning.com</a>
+            <a href="#enrol">Enrolment brief</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Continuity Learning (Pty) Ltd. All rights reserved.</span>
+        <span>Where learning continues, excellence follows.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Resource Detail Modal -->
+  <div class="modal-backdrop" id="resourceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">&times;</button>
+      <span class="modal-label">Learning Library</span>
+      <h3 id="modalTitle">Resource details</h3>
+      <p id="modalInfo"></p>
+      <button type="button" class="btn btn-navy btn-full" id="modalEnquire">Enquire about this resource</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Mobile navigation
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const iconOpen = document.getElementById('iconOpen');
+      const iconClose = document.getElementById('iconClose');
+
+      function setMenu(open) {
+        mobileDrawer.classList.toggle('is-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+      }
+
+      menuToggle.addEventListener('click', () => {
+        setMenu(!mobileDrawer.classList.contains('is-open'));
+      });
+      mobileDrawer.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => setMenu(false));
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+          setMenu(false);
+          menuToggle.focus();
+        }
+      });
+
+      // Programme track filtering
+      const filterTabs = document.querySelectorAll('[data-track-filter]');
+      const trackCards = document.querySelectorAll('[data-track-category]');
+
+      function applyTrackFilter(category) {
+        filterTabs.forEach(tab => {
+          const active = tab.getAttribute('data-track-filter') === category;
+          tab.classList.toggle('is-active', active);
+          tab.setAttribute('aria-pressed', String(active));
+        });
+        trackCards.forEach(card => {
+          const match = category === 'all' || card.getAttribute('data-track-category') === category;
+          card.classList.toggle('hidden', !match);
+        });
+      }
+
+      filterTabs.forEach(tab => {
+        tab.addEventListener('click', () => applyTrackFilter(tab.getAttribute('data-track-filter') || 'all'));
+      });
+
+      document.querySelectorAll('.js-filter-jump').forEach(link => {
+        link.addEventListener('click', () => {
+          const cat = link.getAttribute('data-filter');
+          if (cat) applyTrackFilter(cat);
+        });
+      });
+
+      // Quick pre-select track from programme card -> scroll to enrolment form
+      const enrolTrack = document.getElementById('enrolTrack');
+      const enrolSubject = document.getElementById('enrolSubject');
+      const enrolRegion = document.getElementById('enrolRegion');
+      const enrolFormat = document.getElementById('enrolFormat');
+      const enrolSection = document.getElementById('enrol');
+
+      document.querySelectorAll('.js-select-track').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const track = btn.getAttribute('data-track');
+          if (track && enrolTrack) enrolTrack.value = track;
+          enrolSection.scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => enrolSubject && enrolSubject.focus(), 450);
+        });
+      });
+
+      // Resource search & filter
+      const searchInput = document.getElementById('resourceSearch');
+      const subjectFilter = document.getElementById('subjectFilter');
+      const typeFilter = document.getElementById('typeFilter');
+      const resourceCards = Array.from(document.querySelectorAll('.resource-card'));
+      const emptyState = document.getElementById('emptyState');
+
+      function filterResources() {
+        const query = searchInput.value.trim().toLowerCase();
+        const subject = subjectFilter.value;
+        const type = typeFilter.value;
+        let visible = 0;
+
+        resourceCards.forEach(card => {
+          const matchesQuery = !query ||
+            card.dataset.search.includes(query) ||
+            card.querySelector('h3').textContent.toLowerCase().includes(query);
+          const matchesSubject = subject === 'all' || card.dataset.subject === subject;
+          const matchesType = type === 'all' || card.dataset.type === type;
+          const show = matchesQuery && matchesSubject && matchesType;
+          card.style.display = show ? 'flex' : 'none';
+          if (show) visible++;
+        });
+        emptyState.style.display = visible ? 'none' : 'block';
+      }
+
+      searchInput.addEventListener('input', filterResources);
+      subjectFilter.addEventListener('change', filterResources);
+      typeFilter.addEventListener('change', filterResources);
+
+      // Resource detail modal
+      const modal = document.getElementById('resourceModal');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalInfo = document.getElementById('modalInfo');
+      const modalClose = document.getElementById('modalClose');
+      const modalEnquire = document.getElementById('modalEnquire');
+      let activeResourceSubject = '';
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+      }
+
+      document.querySelectorAll('.resource-view').forEach(btn => {
+        btn.addEventListener('click', () => {
+          modalTitle.textContent = btn.dataset.title || 'Resource details';
+          modalInfo.textContent = btn.dataset.info || '';
+          activeResourceSubject = btn.dataset.subject || '';
+          modal.classList.add('is-open');
+          modalClose.focus();
+        });
+      });
+
+      modalClose.addEventListener('click', closeModal);
+      modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+      });
+      modalEnquire.addEventListener('click', () => {
+        closeModal();
+        if (activeResourceSubject && enrolSubject) {
+          enrolSubject.value = activeResourceSubject;
+        }
+        enrolSection.scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Auto-switch format to Online when International is selected
+      enrolRegion.addEventListener('change', () => {
+        if (enrolRegion.value === 'International (Online)' &&
+            enrolFormat.value === 'Face-to-Face Tutoring (South Africa)') {
+          enrolFormat.value = 'Online — One-on-One';
+        }
+      });
+
+      // Structured Enrolment Form + WhatsApp/Email Handoff
+      const form = document.getElementById('enrolmentForm');
+      const errorBanner = document.getElementById('formError');
+      const handoffPanel = document.getElementById('handoffPanel');
+      const handoffSummary = document.getElementById('handoffSummary');
+      const handoffWhatsapp = document.getElementById('handoffWhatsapp');
+      const handoffEmail = document.getElementById('handoffEmail');
+      const handoffCopy = document.getElementById('handoffCopy');
+      const handoffEdit = document.getElementById('handoffEdit');
+      let latestSummary = '';
+
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+
+        const nameEl = document.getElementById('enrolName');
+        const roleEl = document.getElementById('enrolRole');
+        const emailEl = document.getElementById('enrolEmail');
+        const phoneEl = document.getElementById('enrolPhone');
+        const goalsEl = document.getElementById('enrolGoals');
+
+        const required = [nameEl, emailEl, phoneEl, enrolSubject];
+        let invalid = false;
+
+        required.forEach(field => {
+          const empty = !field.value.trim();
+          const badEmail = field === emailEl && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim());
+          if (empty || badEmail) {
+            field.classList.add('is-invalid');
+            invalid = true;
+          } else {
+            field.classList.remove('is-invalid');
+          }
+        });
+
+        if (invalid) {
+          errorBanner.classList.remove('hidden');
+          const firstBad = form.querySelector('.is-invalid');
+          if (firstBad) firstBad.focus();
+          return;
+        }
+
+        errorBanner.classList.add('hidden');
+
+        const fullName = nameEl.value.trim();
+        const role = roleEl.value;
+        const email = emailEl.value.trim();
+        const phone = phoneEl.value.trim();
+        const region = enrolRegion.value;
+        const track = enrolTrack.value;
+        const subject = enrolSubject.value.trim();
+        const format = enrolFormat.value;
+        const goals = goalsEl.value.trim() || 'Not specified';
+
+        latestSummary = [
+          'Continuity Learning (Pty) Ltd — Enrolment Enquiry',
+          '------------------------------------------------',
+          'Name: ' + fullName + ' (' + role + ')',
+          'Email: ' + email,
+          'Phone / WhatsApp: ' + phone,
+          'Location: ' + region,
+          'Programme Track: ' + track,
+          'Subject / Module: ' + subject,
+          'Preferred Format: ' + format,
+          'Academic Level & Goals: ' + goals
+        ].join('\n');
+
+        handoffSummary.textContent = latestSummary;
+
+        const waMsg = encodeURIComponent(
+          'Hello Continuity Learning, I would like to enquire about enrolment:\n\n' +
+          'Name: ' + fullName + ' (' + role + ')\n' +
+          'Track: ' + track + '\n' +
+          'Subject / Focus: ' + subject + '\n' +
+          'Format: ' + format + ' (' + region + ')\n' +
+          'Email: ' + email + '\n' +
+          'Goals / Level: ' + goals
+        );
+        handoffWhatsapp.href = 'https://wa.me/27614150961?text=' + waMsg;
+
+        const mailSubj = encodeURIComponent('Enrolment Enquiry: ' + track + ' — ' + fullName);
+        const mailBody = encodeURIComponent(latestSummary);
+        handoffEmail.href = 'mailto:info@continuitylearning.com?subject=' + mailSubj + '&body=' + mailBody;
+
+        form.classList.add('hidden');
+        handoffPanel.classList.remove('hidden');
+        handoffWhatsapp.focus();
+      });
+
+      handoffCopy.addEventListener('click', () => {
+        if (!latestSummary || !navigator.clipboard) return;
+        navigator.clipboard.writeText(latestSummary).then(() => {
+          const orig = handoffCopy.textContent;
+          handoffCopy.textContent = 'Copied to clipboard';
+          setTimeout(() => { handoffCopy.textContent = orig; }, 2200);
+        });
+      });
+
+      handoffEdit.addEventListener('click', () => {
+        handoffPanel.classList.add('hidden');
+        form.classList.remove('hidden');
+        document.getElementById('enrolName').focus();
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
