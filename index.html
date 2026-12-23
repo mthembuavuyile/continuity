@@ -510,23 +510,40 @@
        Programmes & Curriculum Tracks
        ========================================================================== */
     .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
       margin-bottom: 30px;
       border-bottom: 1px solid var(--line);
       padding-bottom: 16px;
     }
+    @media (min-width: 640px) {
+      .filter-tabs {
+        display: flex;
+        flex-wrap: nowrap;
+      }
+    }
     .filter-tab {
       background: transparent;
-      border: 1px solid transparent;
+      border: 1px solid var(--line);
       border-radius: var(--radius-sm);
-      padding: 8px 15px;
+      padding: 9px 12px;
       font-family: var(--font-display);
-      font-size: 0.86rem;
-      font-weight: 700;
+      font-size: 0.83rem;
+      font-weight: 600;
       color: var(--ink-body);
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
       transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    @media (min-width: 640px) {
+      .filter-tab {
+        border-color: transparent;
+        padding: 8px 15px;
+        font-size: 0.86rem;
+      }
     }
     .filter-tab:hover {
       color: var(--navy);
