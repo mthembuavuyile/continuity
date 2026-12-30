@@ -10,7 +10,15 @@
 
   /* ---------- Config ---------- */
   var GRADE_ORDER = ['12', '11', '10', '9', '8', '7', '6', '5', '4', '3', '2', '1', 'University'];
-  var TYPE_ORDER = ['Textbook', 'Study Guide', 'Question Paper', 'Memorandum', 'Worksheet', 'Study Notes'];
+  var TYPE_ORDER = ['Textbook', 'Study Guide', 'Worksheet', 'Memorandum', 'Question Paper', 'Study Notes'];
+  var TYPE_PLURAL = { 'Textbook': 'textbooks', 'Study Guide': 'study guides', 'Question Paper': 'past question papers', 'Memorandum': 'memorandums', 'Worksheet': 'worksheets', 'Study Notes': 'study notes' };
+  /* Filters always offer the full planned catalogue. Options with no files yet
+     show a "Soon" badge and a friendly coming-soon panel instead of results. */
+  var PLANNED = {
+    grade: ['12', '11', '10', '9', '8', '7', '6', '5', '4', '3', '2', '1', 'University'],
+    type: ['Textbook', 'Worksheet', 'Memorandum', 'Question Paper', 'Study Notes'],
+    subject: ['Mathematics', 'Physical Sciences', 'Life Sciences', 'Mathematical Literacy', 'Natural Sciences', 'English', 'Python & Data Science']
+  };
   var TYPE_TAG = { 'Textbook': 'tag-green', 'Study Guide': 'tag-green', 'Question Paper': 'tag-navy', 'Memorandum': 'tag-green', 'Worksheet': 'tag-amber', 'Study Notes': 'tag-violet' };
   var LARGE_FILE_BYTES = 5 * 1024 * 1024;
   var SUBJECT_COLOR = {
@@ -74,7 +82,8 @@
     opts = opts || {};
     var col = SUBJECT_COLOR[r.subject] || ['#163A65', '#E8EEF7'];
     var sub = [r.subject];
-    if (r.session || r.year) sub.push([r.session, r.year].filter(Boolean).join(' '));
+    if (r.session) sub.push(r.session + ' ' + (r.year || ''));
+    else if (r.year) sub.push(r.year + ' edition');
     var meta = [];
     if (r.pages) meta.push('<span>' + I.pages + r.pages + (r.pages === 1 ? ' page' : ' pages') + '</span>');
     if (r.size) meta.push('<span>' + I.size + fmtSize(r.size) + '</span>');
@@ -82,8 +91,9 @@
 
     var related = '';
     var relId = r.memo || r.paperOf;
-    if (relId && byId(relId)) {
-      var lbl = r.memo ? 'Matching memorandum' : 'Matching question paper';
+    var rel = relId && byId(relId);
+    if (rel) {
+      var lbl = r.memo ? 'Matching memorandum' : (rel.type === 'Question Paper' ? 'Matching question paper' : 'Matching worksheets');
       related = opts.compact
         ? '<a class="res-link" href="resources.html?id=' + encodeURIComponent(relId) + '">' + lbl + I.link + '</a>'
         : '<button type="button" class="res-link" data-action="jump" data-id="' + esc(relId) + '">' + lbl + I.link + '</button>';
@@ -149,11 +159,23 @@
     modal: document.getElementById('preview-modal')
   };
 
+  function withPlanned(key) {
+    var list = (PLANNED[key] || []).slice();
+    uniq(key).map(String).forEach(function (v) { if (list.indexOf(v) === -1) list.push(v); });
+    return list;
+  }
   var GROUPS = [
-    { key: 'grade', title: 'Grade', values: function () { return GRADE_ORDER.filter(function (g) { return DATA.some(function (r) { return r.grade === g; }); }); }, label: gradeLabel, cols: 2 },
-    { key: 'type', title: 'Resource type', values: function () { return TYPE_ORDER.filter(function (t) { return DATA.some(function (r) { return r.type === t; }); }); } },
-    { key: 'subject', title: 'Subject', values: function () { return uniq('subject').sort(function (a, b) { return countOf('subject', b) - countOf('subject', a) || a.localeCompare(b); }); } },
-    { key: 'year', title: 'Year', values: function () { return uniq('year').sort(function (a, b) { return b - a; }).map(String); }, cols: 2 },
+    { key: 'grade', title: 'Grade', values: function () { return withPlanned('grade').sort(function (a, b) { return GRADE_ORDER.indexOf(a) - GRADE_ORDER.indexOf(b); }); }, label: gradeLabel, cols: 2 },
+    { key: 'type', title: 'Resource type', values: function () { return withPlanned('type').sort(function (a, b) { return TYPE_ORDER.indexOf(a) - TYPE_ORDER.indexOf(b); }); } },
+    { key: 'subject', title: 'Subject', values: function () {
+      var planned = PLANNED.subject;
+      return withPlanned('subject').sort(function (a, b) {
+        return (countOf('subject', b) > 0) - (countOf('subject', a) > 0) || countOf('subject', b) - countOf('subject', a) ||
+          (planned.indexOf(a) + 1 || 99) - (planned.indexOf(b) + 1 || 99) || a.localeCompare(b);
+      });
+    } },
+    /* Year & paper only appear once there is something to choose between */
+    { key: 'year', title: 'Year', values: function () { var y = uniq('year'); return y.length > 1 ? y.sort(function (a, b) { return b - a; }).map(String) : []; }, cols: 2 },
     { key: 'paper', title: 'Paper', values: function () { return uniq('paper').sort(); }, cols: 2 }
   ];
   function uniq(k) { var s = {}; DATA.forEach(function (r) { if (r[k] != null && r[k] !== '') s[r[k]] = 1; }); return Object.keys(s).map(function (v) { return k === 'year' ? Number(v) : v; }); }
@@ -244,10 +266,12 @@
       var base = DATA.filter(function (r) { return matches(r, g.key, tokens); });
       els.filters.querySelectorAll('input[name="' + g.key + '"]').forEach(function (inp) {
         var n = base.filter(function (r) { return String(r[g.key]) === inp.value; }).length;
+        var soon = countOf(g.key, inp.value) === 0;
         inp.checked = state[g.key].indexOf(inp.value) !== -1;
         var opt = inp.closest('.f-opt');
-        opt.querySelector('[data-count]').textContent = n;
-        opt.classList.toggle('is-zero', n === 0 && !inp.checked);
+        opt.querySelector('[data-count]').textContent = soon ? 'Soon' : n;
+        opt.classList.toggle('is-soon', soon);
+        opt.classList.toggle('is-zero', !soon && n === 0 && !inp.checked);
       });
     });
   }
@@ -268,29 +292,116 @@
 
   /* ---------- Render ---------- */
   var lastList = [];
+  var bookShelfEl = document.getElementById('book-shelf');
+  function isShelfBook(r) { return r.featuredBook || r.type === 'Textbook' || r.type === 'Study Guide'; }
+  var SHELF_BOOKS = DATA.filter(isShelfBook);
+
   function render(opts) {
     opts = opts || {};
-    var list = results();
+    var all = results();
+    /* With no search/filters the textbook shelf is shown above, so the grid lists the rest */
+    var showShelf = !activeCount() && !state.q && SHELF_BOOKS.length > 0;
+    if (bookShelfEl) bookShelfEl.hidden = !showShelf;
+    var list = showShelf ? all.filter(function (r) { return !isShelfBook(r); }) : all;
     lastList = list;
     var shown = list.slice(0, state.limit);
     var tokens = rawTokens(state.q);
     els.grid.innerHTML = shown.map(function (r) { return renderCard(r, { tokens: tokens }); }).join('');
     els.grid.classList.toggle('is-list', state.view === 'list');
-    els.empty.hidden = list.length > 0;
+    els.empty.hidden = all.length > 0;
     els.grid.hidden = list.length === 0;
-    els.count.innerHTML = list.length + ' <span>' + (list.length === 1 ? 'resource' : 'resources') + (activeCount() || state.q ? ' found' : ' available') + '</span>';
+    if (!all.length) renderEmpty();
+    if (showShelf) {
+      els.count.innerHTML = list.length + ' <span>worksheets, memos &amp; notes · plus ' + SHELF_BOOKS.length + ' textbooks above</span>';
+    } else {
+      els.count.innerHTML = list.length + ' <span>' + (list.length === 1 ? 'resource' : 'resources') + (activeCount() || state.q ? ' found' : ' available') + '</span>';
+    }
     els.more.hidden = list.length <= state.limit;
     if (els.moreInfo) els.moreInfo.textContent = 'Showing ' + shown.length + ' of ' + list.length;
     var n = activeCount();
     els.reset.disabled = !n && !state.q;
     if (els.filterCount) { els.filterCount.textContent = n; els.filterCount.hidden = !n; }
-    if (els.drawerApply) els.drawerApply.textContent = 'Show ' + list.length + ' result' + (list.length === 1 ? '' : 's');
+    if (els.drawerApply) els.drawerApply.textContent = all.length ? 'Show ' + all.length + ' result' + (all.length === 1 ? '' : 's') : 'Show coming soon';
     els.viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-view') === state.view)); });
     els.quick.forEach(function (b) { b.classList.toggle('is-on', quickMatches(JSON.parse(b.getAttribute('data-quick')))); });
     if (els.sort.value !== state.sort) els.sort.value = state.sort;
     updateCounts();
     renderChips();
     if (!opts.noUrl) syncUrl();
+  }
+
+  /* ---------- Empty / coming-soon panel ---------- */
+  function joinAnd(arr) { return arr.length < 2 ? arr.join('') : arr.slice(0, -1).join(', ') + ' & ' + arr[arr.length - 1]; }
+  function selectionPhrase() {
+    var parts = [];
+    if (state.grade.length) parts.push(joinAnd(state.grade.slice().sort(function (a, b) { return GRADE_ORDER.indexOf(b) - GRADE_ORDER.indexOf(a); }).map(gradeLabel)));
+    if (state.subject.length) parts.push(joinAnd(state.subject));
+    if (state.year.length) parts.push(joinAnd(state.year));
+    if (state.paper.length) parts.push(joinAnd(state.paper));
+    parts.push(state.type.length ? joinAnd(state.type.map(function (t) { return TYPE_PLURAL[t] || t; })) : 'resources');
+    return parts.join(' ');
+  }
+  function suggestions(max) {
+    var tokens = tokensOf(state.q);
+    var selGrades = state.grade.map(function (g) { return g === 'University' ? 13 : Number(g); });
+    return DATA.map(function (r) {
+      var s = 0;
+      if (state.subject.indexOf(r.subject) !== -1) s += 4;
+      if (state.type.indexOf(r.type) !== -1) s += 3;
+      if (selGrades.length) {
+        var g = r.grade === 'University' ? 13 : Number(r.grade);
+        var d = Math.min.apply(null, selGrades.map(function (x) { return Math.abs(x - g); }));
+        s += 3 / (1 + d);
+      }
+      tokens.forEach(function (t) { if (r._hay.indexOf(t) !== -1) s += 1; });
+      if (isShelfBook(r)) s += 0.5;
+      return { r: r, s: s };
+    }).sort(function (a, b) { return b.s - a.s || SORTS.grade(a.r, b.r); }).slice(0, max).map(function (x) { return x.r; });
+  }
+  function renderEmpty() {
+    var hasFilters = activeCount() > 0;
+    var phrase = selectionPhrase();
+    var eyebrow, title, text, waText;
+    if (hasFilters) {
+      eyebrow = 'Coming soon';
+      title = 'We\u2019re still uploading ' + phrase;
+      text = 'Our tutors are preparing these files now. They\u2019ll appear right here as soon as they\u2019re ready \u2014 free, no account needed. Want a heads-up? Message us and we\u2019ll let you know the moment they\u2019re live.';
+      waText = 'Hi Continuity Learning, please let me know when ' + phrase + ' are added to the resource library.';
+    } else {
+      eyebrow = 'No match yet';
+      title = 'Nothing matches \u201c' + state.q + '\u201d yet';
+      text = 'The library currently has ' + DATA.length + ' files: complete textbooks, worksheet packs and memos for ' + coverageText() + '. More grades and subjects are on the way \u2014 tell us what you need and we\u2019ll prioritise it.';
+      waText = 'Hi Continuity Learning, please could you add this to the resource library: ' + state.q;
+    }
+    var picks = suggestions(3);
+    var col;
+    els.empty.innerHTML = '' +
+      '<span class="icon-box soon-icon" aria-hidden="true"><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 16V8m0 0l-3.5 3.5M12 8l3.5 3.5M7 20h10a4 4 0 004-4V8a4 4 0 00-4-4H7a4 4 0 00-4 4v8a4 4 0 004 4z"/></svg></span>' +
+      '<span class="soon-eyebrow">' + esc(eyebrow) + '</span>' +
+      '<h3 class="h-3">' + esc(title) + '</h3>' +
+      '<p>' + esc(text) + '</p>' +
+      '<div class="btn-row">' +
+        '<a class="btn btn-green" href="https://wa.me/27614150961?text=' + encodeURIComponent(waText) + '" target="_blank" rel="noopener">' + (hasFilters ? 'Notify me on WhatsApp' : 'Request it on WhatsApp') + '</a>' +
+        '<button type="button" class="btn btn-outline" data-lib-reset>' + (hasFilters ? 'See what\u2019s available' : 'Clear search') + '</button>' +
+      '</div>' +
+      (picks.length ? '<div class="soon-suggest"><h4>Available now</h4><div class="soon-list">' + picks.map(function (r) {
+        col = SUBJECT_COLOR[r.subject] || ['#163A65', '#E8EEF7'];
+        return '<button type="button" class="soon-item" data-action="jump" data-id="' + esc(r.id) + '">' +
+          '<span class="res-icon" style="--rc:' + col[0] + ';--rc-bg:' + col[1] + '" aria-hidden="true">' + I.doc + (r.type === 'Textbook' ? 'BOOK' : 'PDF') + '</span>' +
+          '<span class="si-text"><strong>' + esc(r.title) + '</strong><small>' + esc([gradeLabel(r.grade), r.type, fmtSize(r.size)].filter(Boolean).join(' \u00b7 ')) + '</small></span>' +
+          '<span class="si-go" aria-hidden="true">' + I.link + '</span>' +
+        '</button>';
+      }).join('') + '</div></div>' : '');
+  }
+  function coverageText() {
+    var bySub = {};
+    DATA.forEach(function (r) { (bySub[r.subject] = bySub[r.subject] || {})[r.grade] = 1; });
+    return joinAnd(Object.keys(bySub).sort(function (a, b) { return Object.keys(bySub[b]).length - Object.keys(bySub[a]).length; }).map(function (s) {
+      var gs = Object.keys(bySub[s]).filter(function (g) { return g !== 'University'; }).map(Number).sort(function (a, b) { return a - b; });
+      if (!gs.length) return s;
+      var range = gs.length > 1 && gs[gs.length - 1] - gs[0] === gs.length - 1 ? 'Grades ' + gs[0] + '\u2013' + gs[gs.length - 1] : (gs.length > 1 ? 'Grades ' : 'Grade ') + gs.join(', ');
+      return range + ' ' + s;
+    }));
   }
 
   /* ---------- URL state ---------- */
@@ -311,7 +422,7 @@
       state[g.key] = v ? v.split(',').map(function (x) { return x.trim(); }).filter(Boolean).map(function (x) {
         if (g.key === 'grade' && /^uni/i.test(x)) return 'University';
         if (g.key === 'type') { var m = TYPE_ORDER.filter(function (t) { return t.toLowerCase().indexOf(x.toLowerCase()) === 0; })[0]; return m || x; }
-        if (g.key === 'subject') { var s = uniq('subject').filter(function (t) { return t.toLowerCase() === x.toLowerCase() || norm(t) === norm(x); })[0]; return s || x; }
+        if (g.key === 'subject') { var s = GROUPS[2].values().filter(function (t) { return t.toLowerCase() === x.toLowerCase() || norm(t) === norm(x); })[0]; return s || x; }
         if (g.key === 'paper') return x.toUpperCase();
         return x;
       }) : [];
@@ -410,7 +521,15 @@
     });
   });
 
-  document.querySelectorAll('[data-lib-reset]').forEach(function (b) { b.addEventListener('click', function () { resetAll(); }); });
+  /* delegated: the coming-soon panel is re-rendered, so bind on document */
+  document.addEventListener('click', function (e) { if (e.target.closest('[data-lib-reset]')) resetAll(); });
+
+  /* Mark quick filters that have no files yet */
+  els.quick.forEach(function (b) {
+    var qf = JSON.parse(b.getAttribute('data-quick'));
+    var n = DATA.filter(function (r) { return Object.keys(qf).every(function (k) { return qf[k].indexOf(String(r[k])) !== -1; }); }).length;
+    if (!n) { b.classList.add('is-soon'); b.insertAdjacentHTML('beforeend', '<b>Soon</b>'); }
+  });
 
   /* "/" focuses search */
   document.addEventListener('keydown', function (e) {
@@ -453,7 +572,7 @@
     if (idx === -1) {
       GROUPS.forEach(function (g) { state[g.key] = []; });
       state.grade = [r.grade]; state.subject = [r.subject];
-      if (r.year) state.year = [String(r.year)];
+      if (r.year && GROUPS[3].values().length) state.year = [String(r.year)];
       state.q = ''; els.search.value = ''; if (state.sort === 'relevance') state.sort = 'newest';
       render();
       idx = lastList.indexOf(r);
@@ -529,9 +648,9 @@
 
   /* ---------- Featured Textbooks Shelf ---------- */
   var bookGrid = document.getElementById('book-grid');
-  var bookShelf = document.getElementById('book-shelf');
+  var bookShelf = bookShelfEl;
   if (bookGrid && bookShelf) {
-    var books = DATA.filter(function (r) { return r.featuredBook || r.type === 'Textbook' || r.type === 'Study Guide'; });
+    var books = SHELF_BOOKS.slice().sort(SORTS.grade);
     if (!books.length) {
       bookShelf.hidden = true;
     } else {
@@ -571,9 +690,11 @@
   /* ---------- Hero stats ---------- */
   function setStat(k, v) { var el = document.querySelector('[data-stat="' + k + '"]'); if (el) el.textContent = v; }
   setStat('total', DATA.length);
-  setStat('papers', DATA.filter(function (r) { return r.type === 'Question Paper'; }).length);
+  setStat('books', SHELF_BOOKS.length);
+  setStat('worksheets', DATA.filter(function (r) { return r.type === 'Worksheet'; }).length);
   setStat('memos', DATA.filter(function (r) { return r.type === 'Memorandum'; }).length);
-  setStat('worksheets', DATA.filter(function (r) { return r.type === 'Worksheet' || r.type === 'Study Notes' || r.type === 'Textbook' || r.type === 'Study Guide'; }).length);
+  setStat('papers', DATA.filter(function (r) { return r.type === 'Question Paper'; }).length);
+  setStat('pages', DATA.reduce(function (n, r) { return n + (r.pages || 0); }, 0).toLocaleString('en-ZA'));
   setStat('subjects', uniq('subject').length);
 
   /* ---------- Init ---------- */

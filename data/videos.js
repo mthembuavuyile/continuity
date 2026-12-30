@@ -33,7 +33,7 @@ window.CL_VIDEOS = [
     featured: true,
     track: 'high-school',
     file: 'laws-of-exponents.mp4',
-    relatedResource: 'g11-mathematics-ws-exponents-surds',
+    relatedResource: 'g11-mathematics-ws-all-topics',
     nextVideo: 'laws-of-exponents-4-rules'
   },
   {
@@ -52,7 +52,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'laws-of-exponents-the-easy-way-4-rules.mp4',
-    relatedResource: 'g11-mathematics-ws-exponents-surds',
+    relatedResource: 'g11-mathematics-ws-all-topics',
     nextVideo: 'laws-of-exponents-4-rules'
   },
 
@@ -73,7 +73,7 @@ window.CL_VIDEOS = [
     featured: true,
     track: 'primary-senior',
     file: 'multiply-by-11-in-your-head.mp4',
-    relatedResource: 'g8-mathematics-ws-whole-numbers-fractions',
+    relatedResource: 'g8-mathematics-ws-all-topics',
     nextVideo: 'solve-any-linear-equation'
   },
   {
@@ -92,7 +92,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'primary-senior',
     file: 'solve-any-linear-equation.mp4',
-    relatedResource: 'g9-mathematics-ws-algebraic-equations',
+    relatedResource: 'g9-mathematics-ws-all-topics',
     nextVideo: 'laws-of-exponents-4-rules'
   },
   {
@@ -111,7 +111,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'laws-of-exponents-4-rules.mp4',
-    relatedResource: 'g9-mathematics-ws-integers-exponents',
+    relatedResource: 'g9-mathematics-ws-all-topics',
     nextVideo: 'theorem-of-pythagoras'
   },
   {
@@ -130,7 +130,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'theorem-of-pythagoras.mp4',
-    relatedResource: 'g11-mathematics-ws-analytical-geometry',
+    relatedResource: 'g11-mathematics-ws-all-topics',
     nextVideo: 'newtons-3-laws-of-motion-under-1-minute'
   },
   {
@@ -149,7 +149,7 @@ window.CL_VIDEOS = [
     featured: true,
     track: 'high-school',
     file: 'newtons-3-laws-of-motion-under-1-minute.mp4',
-    relatedResource: 'g11-physical-sciences-ws-newton-s-laws',
+    relatedResource: 'book-g12-physical-sciences-complete',
     nextVideo: 'inside-an-atom'
   },
   {
@@ -168,7 +168,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'primary-senior',
     file: 'inside-an-atom.mp4',
-    relatedResource: 'g10-physical-sciences-ws-matter-classification',
     nextVideo: 'active-vs-passive-voice'
   },
 
@@ -189,7 +188,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'primary-senior',
     file: 'active-vs-passive-voice.mp4',
-    relatedResource: 'g6-english-ws-comprehension-language-structures',
     nextVideo: 'write-an-essay-intro-that-hooks'
   },
   {
@@ -208,7 +206,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'write-an-essay-intro-that-hooks.mp4',
-    relatedResource: 'g6-english-ws-comprehension-language-structures',
     nextVideo: 'your-first-line-of-python'
   },
 
@@ -229,7 +226,6 @@ window.CL_VIDEOS = [
     featured: true,
     track: 'tech',
     file: 'what-does-a-data-scientist-do.mp4',
-    relatedResource: 'uni-python-data-science-ws-python-foundations',
     nextVideo: 'your-first-line-of-python'
   },
   {
@@ -248,7 +244,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'your-first-line-of-python.mp4',
-    relatedResource: 'uni-python-data-science-ws-python-foundations',
     nextVideo: 'python-lists-and-loops'
   },
   {
@@ -267,7 +262,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'python-lists-and-loops.mp4',
-    relatedResource: 'uni-python-data-science-notes-python-cheat-sheet',
     nextVideo: 'pivot-tables-in-30-seconds'
   },
   {
@@ -286,7 +280,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'pivot-tables-in-30-seconds.mp4',
-    relatedResource: 'uni-sql-ws-sql-queries-joins',
     nextVideo: 'xlookup-in-30-seconds'
   },
   {
@@ -305,7 +298,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'xlookup-in-30-seconds.mp4',
-    relatedResource: 'uni-sql-ws-sql-queries-joins',
     nextVideo: 'what-is-machine-learning'
   },
   {
@@ -324,7 +316,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'what-is-machine-learning.mp4',
-    relatedResource: 'uni-python-data-science-ws-intro-to-machine-learning',
     nextVideo: 'supervised-vs-unsupervised-learning'
   },
   {
@@ -343,7 +334,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'tech',
     file: 'supervised-vs-unsupervised-learning.mp4',
-    relatedResource: 'uni-python-data-science-ws-intro-to-machine-learning',
     nextVideo: 'what-is-clustering-k-means'
   },
   {
@@ -362,7 +352,6 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'university',
     file: 'what-is-clustering-k-means.mp4',
-    relatedResource: 'uni-python-data-science-ws-intro-to-machine-learning',
     nextVideo: 'the-feynman-technique'
   },
 
@@ -383,7 +372,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'the-feynman-technique.mp4',
-    relatedResource: 'g12-mathematics-notes-exam-formula-sheet-summary',
+    relatedResource: 'book-g12-mathematics-complete',
     nextVideo: 'spaced-repetition'
   },
   {
@@ -402,7 +391,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'spaced-repetition.mp4',
-    relatedResource: 'g12-physical-sciences-notes-data-sheets-definitions',
+    relatedResource: 'book-g12-physical-sciences-complete',
     nextVideo: 'stop-rereading-your-notes'
   },
   {
@@ -421,7 +410,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'stop-rereading-your-notes.mp4',
-    relatedResource: 'g12-mathematics-2024-nov-p1',
+    relatedResource: 'g12-mathematics-ws-all-topics',
     nextVideo: 'the-pomodoro-technique'
   },
   {
@@ -458,7 +447,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'high-school',
     file: 'mistakes-are-data.mp4',
-    relatedResource: 'g12-mathematics-2024-nov-p1-memo',
+    relatedResource: 'g12-mathematics-memo-all-topics',
     nextVideo: 'back-to-school-checklist'
   },
   {
@@ -605,7 +594,7 @@ window.CL_VIDEOS = [
     featured: false,
     track: 'matric',
     file: 'matric-results-what-next.mp4',
-    relatedResource: 'g12-mathematics-2024-nov-p1',
+    relatedResource: 'g12-mathematics-ws-all-topics',
     nextVideo: 'laws-of-exponents'
   },
 

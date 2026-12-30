@@ -74,12 +74,10 @@
   var latest = document.querySelector('[data-latest]');
   if (latest && window.CL_RESOURCES && window.CL_renderCard) {
     var count = parseInt(latest.getAttribute('data-latest'), 10) || 6;
-    var picks = window.CL_RESOURCES
-      .filter(function (r) { return r.type === 'Question Paper' || r.type === 'Worksheet'; })
-      .sort(function (a, b) { return (b.year - a.year) || (a.grade === '12' ? -1 : 1); });
-    // mix of papers and worksheets
-    var papers = picks.filter(function (r) { return r.type === 'Question Paper'; });
-    var ws = picks.filter(function (r) { return r.type === 'Worksheet'; });
+    var byGrade = function (a, b) { return (b.year - a.year) || (Number(b.grade) || 0) - (Number(a.grade) || 0); };
+    // mix of textbooks / papers and worksheets (only real, uploaded files are catalogued)
+    var papers = window.CL_RESOURCES.filter(function (r) { return r.type === 'Question Paper' || r.type === 'Textbook'; }).sort(byGrade);
+    var ws = window.CL_RESOURCES.filter(function (r) { return r.type === 'Worksheet'; }).sort(byGrade);
     var mixed = [];
     for (var i = 0; mixed.length < count && (i < papers.length || i < ws.length); i++) {
       if (papers[i]) mixed.push(papers[i]);
