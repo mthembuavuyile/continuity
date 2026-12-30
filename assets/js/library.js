@@ -480,7 +480,6 @@
   function openPreview(r, trigger) {
     var src = previewPath(r);
     if (!src) return;
-    if (isLarge(r) && !r.previewFile && !r.previewUrl) { window.open(src, '_blank', 'noopener'); return; }
     if (!canInlinePdf()) { window.open(src, '_blank', 'noopener'); return; }
     lastFocus = trigger || document.activeElement;
     var isSample = isLarge(r) && (r.previewFile || r.previewUrl);
@@ -497,7 +496,7 @@
       mDl.href = fullSrc;
       mDl.setAttribute('download', fileName(r));
       mDl.removeAttribute('target');
-      var dlTxt2 = mDl.querySelector('.btn-txt'); if (dlTxt2) dlTxt2.textContent = isLarge(r) && r.size ? 'Full PDF (' + fmtSize(r.size) + ')' : 'Download';
+      var dlTxt2 = mDl.querySelector('.btn-txt'); if (dlTxt2) dlTxt2.textContent = isLarge(r) && r.size ? 'Download (' + fmtSize(r.size) + ')' : 'Download';
     }
     mNew.href = src;
     mLoading.hidden = false;
@@ -560,7 +559,7 @@
               '<h3>' + esc(b.title) + '</h3>' +
               (b.description ? '<p>' + esc(b.description) + '</p>' : '') +
               '<div class="book-actions">' +
-                '<button type="button" class="btn btn-outline" data-action="preview" data-id="' + esc(b.id) + '">' + I.eye + 'Sample preview</button>' +
+                '<button type="button" class="btn btn-outline" data-action="preview" data-id="' + esc(b.id) + '">' + I.eye + ((b.previewFile || b.previewUrl) ? 'Sample preview' : 'Preview') + '</button>' +
                 fullBtn +
               '</div>' +
             '</div>' +

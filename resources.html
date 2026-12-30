@@ -120,8 +120,6 @@
 
       <!-- Results -->
       <div class="lib-main">
-        <!-- SAMPLE NOTICE: remove this block once real documents have been uploaded -->
-        <div class="note note-amber lib-notice"><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 11v5m0-8h.01"/></svg><span><strong>Preview library:</strong> placeholder drafts remain active while Continuity Learning's official textbooks, papers and worksheets are uploaded in batches.</span></div>
 
         <!-- Featured Continuity Textbooks & Complete Editions -->
         <div class="book-shelf" id="book-shelf">
@@ -182,23 +180,6 @@
       </div>
     </div>
   </div>
-
-  <!-- Preview modal -->
-  <div class="modal" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" aria-hidden="true">
-    <div class="modal-backdrop" data-close></div>
-    <div class="modal-panel">
-      <div class="modal-head">
-        <div class="mh-text"><h2 id="pm-title">Preview</h2><p id="pm-meta"></p></div>
-        <a class="icon-btn" id="pm-newtab" href="#" target="_blank" rel="noopener" aria-label="Open in new tab" title="Open in new tab"><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2h4"/></svg></a>
-        <a class="btn btn-navy" id="pm-download" href="#" download><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="btn-txt">Download</span></a>
-        <button type="button" class="icon-btn" data-close aria-label="Close preview"><svg class="i i-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
-      </div>
-      <div class="modal-body">
-        <div class="modal-loading" id="pm-loading">Loading preview…</div>
-        <iframe id="pm-frame" title="Document preview" src="about:blank"></iframe>
-      </div>
-    </div>
-  </div>
 </section>
 
 <section class="section section-tint">
@@ -215,6 +196,23 @@
   </div>
 </section>
 </main>
+
+<!-- Preview modal -->
+<div class="modal" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel">
+    <div class="modal-head">
+      <div class="mh-text"><h2 id="pm-title">Preview</h2><p id="pm-meta"></p></div>
+      <a class="icon-btn" id="pm-newtab" href="#" target="_blank" rel="noopener" aria-label="Open in new tab" title="Open in new tab"><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2h4"/></svg></a>
+      <a class="btn btn-navy" id="pm-download" href="#" download><svg class="i" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="btn-txt">Download</span></a>
+      <button type="button" class="icon-btn" data-close aria-label="Close preview"><svg class="i i-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-loading" id="pm-loading">Loading preview…</div>
+      <iframe id="pm-frame" title="Document preview" src="about:blank"></iframe>
+    </div>
+  </div>
+</div>
 
 <footer class="site-footer">
   <div class="container">
